@@ -1,16 +1,22 @@
-## Home
-## Config
+#### Home
+#### Config
 
-## Items
+#### Items
 HeartyShank
+
 Iron Apple
 
-## Enchantments
+#### Enchantments
 Famine
+
 Eternal Feast
+
 Fasting
+
 Gluttony
 
-## Potion Effects
+
+#### Potion Effects
 Metabolism
+
 Iron Stomach
