@@ -6,9 +6,9 @@
 #### HUD
 
 #### Items
-HeartyShank
+![](https://github.com/yeelp/Scaling-Feast/blob/master/images/heartyshank.png) [Hearty Shank](https://github.com/yeelp/Scaling-Feast/wiki/Hearty-Shank)
 
-Iron Apple
+![](https://github.com/yeelp/Scaling-Feast/blob/master/images/ironapple.png) [Iron Apple](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Apple)
 
 #### Enchantments
 Famine
@@ -21,6 +21,6 @@ Gluttony
 
 
 #### Potion Effects
-Metabolism
+![](https://github.com/yeelp/Scaling-Feast/blob/master/images/metabolism.png) [Metabolism](https://github.com/yeelp/Scaling-Feast/wiki/Metabolism)
 
-![](https://github.com/yeelp/Scaling-Feast/blob/master/images/ironstomach.png) Iron Stomach
+![](https://github.com/yeelp/Scaling-Feast/blob/master/images/ironstomach.png) [Iron Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Stomach)
