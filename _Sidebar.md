@@ -1,26 +1,26 @@
-### Home
-### Config
+### [Home](https://github.com/yeelp/Scaling-Feast/wiki)
+### [Config](https://github.com/yeelp/Scaling-Feast/wiki/Config)
 
-### Features
+### [Features](https://github.com/yeelp/Scaling-Feast/wiki/Features)
 
-#### HUD
+#### [HUD](https://github.com/yeelp/Scaling-Feast/wiki/HUD)
 
-#### Items
+#### [Items](https://github.com/yeelp/Scaling-Feast/wiki/Items)
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/heartyshank.png) [Hearty Shank](https://github.com/yeelp/Scaling-Feast/wiki/Hearty-Shank)
 
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/ironapple.png) [Iron Apple](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Apple)
 
-#### Enchantments
-Famine
+#### [Enchantments](https://github.com/yeelp/Scaling-Feast/wiki/Enchantments)
+[Famine](https://github.com/yeelp/Scaling-Feast/wiki/Famine)
 
-Eternal Feast
+[Eternal Feast](https://github.com/yeelp/Scaling-Feast/wiki/Eternal-Feast)
 
-Fasting
+[Fasting](https://github.com/yeelp/Scaling-Feast/wiki/Fasting)
 
-Gluttony
+[Gluttony](https://github.com/yeelp/Scaling-Feast/wiki/Gluttony)
 
 
-#### Potion Effects
+#### [Potion Effects](https://github.com/yeelp/Scaling-Feast/wiki/Potion-Effects)
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/metabolism.png) [Metabolism](https://github.com/yeelp/Scaling-Feast/wiki/Metabolism)
 
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/ironstomach.png) [Iron Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Stomach)
