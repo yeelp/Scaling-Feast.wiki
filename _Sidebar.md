@@ -23,4 +23,4 @@ Gluttony
 #### Potion Effects
 Metabolism
 
-Iron Stomach
+![](https://github.com/yeelp/Scaling-Feast/blob/master/images/ironstomach.png) Iron Stomach
