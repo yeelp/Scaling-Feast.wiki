@@ -16,9 +16,9 @@ The Enchanted Iron Apple is currently only obtainable through loot chests.
 ## Usage
 Upon eating any variant of the Iron Apple, the player is immediately healed for 4 (heart icons) health.
 
-A regular Iron Apple provides Metabolism II for X seconds.
+A regular Iron Apple provides [Metabolism](https://github.com/yeelp/Scaling-Feast/wiki/Metabolism) II for X seconds.
 
-An enchanted Iron Apple provides Metabolism IV for X seconds and Iron Stomach II for 6 minutes (Verify)
+An enchanted Iron Apple provides Metabolism IV for X seconds and [Iron Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Stomach) II for 6 minutes (Verify)
 
 Iron Apples can be eaten even if the player has max hunger. Both Iron Apple variants restore no hunger on their own, only through the Metabolism effect they provide.
 
