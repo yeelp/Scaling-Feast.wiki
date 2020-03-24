@@ -4,3 +4,5 @@ Gluttony Level|Foodstuff Food Stats increase
 1|50%
 2|100%
 3|200%
+
+Note that Gluttony and Fasting are mutually exclusive. No chestplate can have both enchantments. If a chestplate is cheated to have both enchantments, they both function normally.
