@@ -6,3 +6,7 @@ The Hearty Shank is an edible item added by Scaling Feast. It restores 4 (![](ht
 ## Crafting
 
 (Insert crafting recipe here)
+
+## Generation
+
+The Hearty Shank generates in Stronghold crossing chests. A single shank is placed in 20% of all chests(Verify).
