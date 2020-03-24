@@ -1,0 +1,1 @@
+The Eternal Feast enchantment in an enchantment applicable to swords. When applied, the user will gain some hunger whenever they kill an entity.
