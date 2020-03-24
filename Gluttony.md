@@ -1,0 +1,1 @@
+Gluttony is a treasure enchantment applicable to chestplates.
