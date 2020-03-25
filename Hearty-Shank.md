@@ -5,7 +5,7 @@ The Hearty Shank is an edible item added by Scaling Feast. It restores 4 (![](ht
 
 ## Crafting
 
-(Insert crafting recipe here)
+![](https://github.com/yeelp/Scaling-Feast/blob/master/images/heartyshankcrafting.png)
 
 ## Generation
 
