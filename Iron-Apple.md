@@ -5,7 +5,7 @@ There is also an uncraftable, rare **enchanted Iron Apple** that grants a strong
 
 ## Crafting
 
-(Crafting recipe for Iron Apple)
+![](https://github.com/yeelp/Scaling-Feast/blob/master/images/ironapplecrafting.png)
 
 The Enchanted Iron Apple is currently only obtainable through loot chests.
 
