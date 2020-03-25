@@ -24,7 +24,7 @@ Iron Apples can be eaten even if the player has max hunger. Both Iron Apple vari
 
 ### As a crafting ingredient
 
-(Recipe for Hearty Shank)
+![](https://github.com/yeelp/Scaling-Feast/blob/master/images/heartyshankcrafting.png)
 
 ## Trivia
 
