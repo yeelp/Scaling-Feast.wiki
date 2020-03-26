@@ -10,7 +10,7 @@
 
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/ironapple.png) [Iron Apple](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Apple)
 
-#### [Enchantments](https://github.com/yeelp/Scaling-Feast/wiki/Enchantments)
+#### Enchantments
 [Famine](https://github.com/yeelp/Scaling-Feast/wiki/Famine)
 
 [Eternal Feast](https://github.com/yeelp/Scaling-Feast/wiki/Eternal-Feast)
@@ -20,7 +20,7 @@
 [Gluttony](https://github.com/yeelp/Scaling-Feast/wiki/Gluttony)
 
 
-#### [Potion Effects](https://github.com/yeelp/Scaling-Feast/wiki/Potion-Effects)
+#### Potion Effects
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/metabolism.png) [Metabolism](https://github.com/yeelp/Scaling-Feast/wiki/Metabolism)
 
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/ironstomach.png) [Iron Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Stomach)
