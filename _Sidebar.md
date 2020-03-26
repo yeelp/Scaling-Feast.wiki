@@ -5,7 +5,7 @@
 
 #### [HUD](https://github.com/yeelp/Scaling-Feast/wiki/HUD)
 
-#### [Items](https://github.com/yeelp/Scaling-Feast/wiki/Items)
+#### Items
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/heartyshank.png) [Hearty Shank](https://github.com/yeelp/Scaling-Feast/wiki/Hearty-Shank)
 
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/ironapple.png) [Iron Apple](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Apple)
