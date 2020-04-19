@@ -8,9 +8,9 @@
 #### [Commands](https://github.com/yeelp/Scaling-Feast/wiki/Commands)
 
 #### Modules
-[The Spice of Life](https://github.com/yeelp/Scaling-Feast/wiki/spiceoflifemodule)
+![](https://raw.githubusercontent.com/squeek502/SpiceOfLife/1.12/resources/assets/spiceoflife/textures/items/bookfoodjournal.png) [The Spice of Life](https://github.com/yeelp/Scaling-Feast/wiki/spiceoflifemodule)
 
-[Spice of Life: Carrot Edition](https://github.com/yeelp/Scaling-Feast/wiki/solcarrotmodule)
+![](https://raw.githubusercontent.com/Cazsius/Spice-of-Life-Carrot-Edition/1.14/src/main/resources/assets/solcarrot/textures/items/food_book.png) [Spice of Life: Carrot Edition](https://github.com/yeelp/Scaling-Feast/wiki/solcarrotmodule)
 
 #### Items
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/heartyshank.png) [Hearty Shank](https://github.com/yeelp/Scaling-Feast/wiki/Hearty-Shank)
