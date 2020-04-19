@@ -7,6 +7,11 @@
 
 #### [Commands](https://github.com/yeelp/Scaling-Feast/wiki/Commands)
 
+#### Modules
+[The Spice of Life](https://github.com/yeelp/Scaling-Feast/wiki/spiceoflifemodule)
+
+[Spice of Life: Carrot Edition](https://github.com/yeelp/Scaling-Feast/wiki/solcarrotmodule)
+
 #### Items
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/heartyshank.png) [Hearty Shank](https://github.com/yeelp/Scaling-Feast/wiki/Hearty-Shank)
 
