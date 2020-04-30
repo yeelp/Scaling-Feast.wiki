@@ -15,6 +15,11 @@ The Hearty Shank generates in Stronghold crossing chests. A single shank is plac
 
 Eating the Hearty Shank restores 4 (![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)) hunger and 6.4 (saturation icons) saturation. Upon consumption by the player, it increases that player's overall maximum hunger by a configurable amount (default 2 (![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)) hunger).
 
+### As a Crafting Ingredient
+A Hearty Shank is used with 6 wheat and 2 eggs to make a Hearty Feast.
+(Crafting recipe for feast)
+
 ### As a Brewing Ingredient
 
+The Hearty Shank can be brewed with a Thick Potion to brew a Metabolism Potion
 (Brewing recipe for Metabolic Potion)
