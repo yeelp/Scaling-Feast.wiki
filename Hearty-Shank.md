@@ -9,7 +9,7 @@ The Hearty Shank is an edible item added by Scaling Feast used to increase a pla
 
 ## Generation
 
-The Hearty Shank generates in Stronghold crossing chests. A single shank is placed in 20% of all chests(Verify).
+The Hearty Shank generates in Stronghold crossing chests. A single shank is placed in 20% of all chests.
 
 ## Usage
 
