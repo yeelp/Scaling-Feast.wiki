@@ -11,7 +11,28 @@ The Enchanted Iron Apple is currently only obtainable through loot chests.
 
 ## Generation
 
-(Describe loot chests that Iron Apples spawn in)
+Iron Apples are injected into certain loot chests as a separate loot pool. This pool always has one roll, and each entry has no quality associated with it. The following loots tables are listed alphabetically.
+
+### Abandoned Mineshaft
+A single Iron Apple generates in one in every eight loot chests (12.5% of the time)
+
+### Desert Pyramid
+1-2 Iron Apples can be found in a loot chest 18.74% of the time. In addition, 6.25% of chests will instead contain an enchanted Iron Apple.
+
+### End City Treasure
+10% of chests will contain an enchanted Iron Apple
+
+### Jungle Temple
+1-2 Iron Apples can be found in a loot chest 18.74% of the time. In addition, 6.25% of chests will instead contain an enchanted Iron Apple.
+
+### Nether Bridge
+Approximately 16.7% of chests will contain a single Iron Apple.
+
+### Simple Dungeon
+15% of chests will contain 1-2 Iron Apples. 5% of chests will contain an enchanted Iron Apple.
+
+### Woodland Mansion
+Approximately 6.67% of chests will contain 1-2 Iron Apples, whereas 13.3% of chests will contain an enchanted Iron Apple
 
 ## Usage
 Upon eating any variant of the Iron Apple, the player is immediately healed for 4 (heart icons) health.
