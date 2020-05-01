@@ -10,3 +10,7 @@ The modifier is stored as an NBT short called "mod". If this module is enabled, 
 
 ## Tooltips
 Scaling Feast will place tooltips on food items that, when eaten, will decrease that player's modifier value (effectively *lowering* a player's maximum hunger). Scaling Feast will also place tooltips on food items that, when eaten, will increase a player's modifier value (effectively *restoring* lost max hunger).
+
+## Gallery
+
+<TODO: ADD IMAGES OF TOOLTIPS>
