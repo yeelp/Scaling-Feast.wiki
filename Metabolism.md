@@ -1,0 +1,34 @@
+# Metabolism
+
+**Metabolism** is a potion effect added by Scaling Feast the passively restores a player's hunger in a manner identical to vanilla's Regeneration.
+
+## Effect
+Metabolism restores a players hunger in the exact same way vanilla's Regeneration would restore health. It also makes the player's hunger bar bob in the same fashion.
+
+Level | Tick Per ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerhalf.png) | ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png) Per Second
+------|----------------------------------------------------------------------------------------|----------------|
+1 | 50 | 0.2
+2 | 25 | 0.4
+3 | 12 | 0.8
+4 | 6 | 1.66
+5 | 3 | 3.33
+6+ | 1 | 10
+
+## Causes
+
+Cause | Potency | Length (Minutes:Seconds)
+------|---------|-----------------
+![](https://github.com/yeelp/Scaling-Feast/blob/master/images/ironapple.png) [Iron Apple](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Apple) | II | 0:20
+![](https://github.com/yeelp/Scaling-Feast/blob/master/images/ironapple.png) [Enchanted Iron Apple](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Apple) | IV | 0:20
+Metabolic Potion | I | 2:00
+Metabolic Potion (Extended) | I | 4:00
+Metabolic Potion II | II | 1:00
+Splash Metabolic Potion | I | 1:00
+Splash Metabolic Potion (Extended) | I | 
+Splash Metabolic Potion II | II | 
+Lingering Metabolic Potion | I | 
+Lingering Metabolic Potion (Extended) | I | 
+Lingering Metabolic Potion II | II | 
+Metabolic Arrow | I | 
+Metabolic Arrow (Extended) | I | 
+Metabolic Arrow II | II |
