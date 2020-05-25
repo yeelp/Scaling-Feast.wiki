@@ -24,11 +24,13 @@ Metabolic Potion | I | 2:00
 Metabolic Potion (Extended) | I | 4:00
 Metabolic Potion II | II | 1:00
 Splash Metabolic Potion | I | 1:00
-Splash Metabolic Potion (Extended) | I | 
-Splash Metabolic Potion II | II | 
-Lingering Metabolic Potion | I | 
-Lingering Metabolic Potion (Extended) | I | 
-Lingering Metabolic Potion II | II | 
-Metabolic Arrow | I | 
-Metabolic Arrow (Extended) | I | 
-Metabolic Arrow II | II |
+Splash Metabolic Potion (Extended) | I | 4:00
+Splash Metabolic Potion II | II | 1:00
+Lingering Metabolic Potion | I | 0:30
+Lingering Metabolic Potion (Extended) | I | 1:00 
+Lingering Metabolic Potion II | II | 0:15
+Metabolic Arrow | I | 0:15
+Metabolic Arrow (Extended) | I | 0:30 
+Metabolic Arrow II | II | 0:07&dagger;
+
+&dagger; Minecraft displays seven seconds, but the true duration is 7.5 seconds.
