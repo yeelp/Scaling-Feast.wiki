@@ -1,7 +1,7 @@
 
 # Hearty Shank
 
-The Hearty Shank is an edible item added by Scaling Feast used to increase a player's maximum hunger.
+The **Hearty Shank** is an edible item added by Scaling Feast used to increase a player's maximum hunger.
 
 ## Crafting
 
