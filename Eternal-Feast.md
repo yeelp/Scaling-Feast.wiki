@@ -1,5 +1,5 @@
 # Eternal Feast 
-The Eternal Feast enchantment in a treasure enchantment applicable to swords. When applied, the user will gain some hunger whenever they kill an entity, depending on the level. In particular, the user gains 2 hunger (![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)) per kill, per level, see the table below
+The **Eternal Feast** enchantment in a treasure enchantment applicable to swords. When applied, the user will gain some hunger whenever they kill an entity, depending on the level. In particular, the user gains 2 hunger (![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)) per kill, per level, see the table below
 Eternal Feast Level|Hunger Gained Per Kill
 -------------------|----------------------
 1|2 (![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png))
