@@ -41,7 +41,7 @@ A regular Iron Apple provides [Metabolism](https://github.com/yeelp/Scaling-Feas
 
 An enchanted Iron Apple provides Metabolism IV for 20 seconds, restoring 68 hunger (34 x ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)) over the full duration of the effect,  and [Iron Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Stomach) II for 6 minutes, reducing exhaustion by 40%.
 
-Iron Apples can be eaten even if the player has max hunger. Both Iron Apple variants restore no hunger on their own, only through the Metabolism effect they provide. Should a player's hunger bar be full (or completely fill through the Metabolism effect) any additional hunger provided through the Metabolism effect will instead increase a player's saturation.
+Iron Apples can be eaten even if the player has max hunger. Both Iron Apple variants restore no hunger on their own, only through the Metabolism effect they provide.
 
 ### As a crafting ingredient
 
