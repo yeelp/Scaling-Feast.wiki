@@ -3,7 +3,7 @@
 **Metabolism** is a potion effect added by Scaling Feast the passively restores a player's hunger in a manner identical to vanilla's Regeneration.
 
 ## Effect
-Metabolism restores a players hunger in the exact same way vanilla's Regeneration would restore health. It also makes the player's hunger bar bob in the same fashion.
+Metabolism restores a players hunger in the exact same way vanilla's Regeneration would restore health. It also makes the player's hunger bar bob in the same fashion. If a player's hunger bar should be full, or fill up completely during the duration of the effect, the effect will instead begin to increase a player's saturation instead in exactly the same manner as outlined below.
 
 Level | Tick Per ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerhalf.png) | ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png) Per Second
 ------|----------------------------------------------------------------------------------------|----------------|
