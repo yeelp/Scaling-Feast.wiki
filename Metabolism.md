@@ -34,3 +34,9 @@ Metabolic Arrow (Extended) | I | 0:30
 Metabolic Arrow II | II | 0:07&dagger;
 
 &dagger; Minecraft displays seven seconds, but the true duration is 7.5 seconds.
+
+## History
+
+In versions 1.4.0 and below, Metabolism has a different icon: ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/metabolism_old.png) 
+
+It was changed to the current icon to be more similar to vanilla Regeneration icon and to distinguish it more from the new potion effects added in 1.5.0.
