@@ -1,7 +1,7 @@
 # Famine
 The **Famine** enchantment is an enchantment that is applicable to swords. Upon striking a non player entity, that entity is given a Weakness effect for 15 seconds. If the struck entity is instead a player, that struck player will have their foodstats reduced. The amount of the deduction depends on the enchantment level of Famine. 
 
-Enchantment Level|Food Stats Deduction (Player Victims Only)|Weakness Level (Non-Players Victims Only)
+Enchantment Level|Food Stats Deduction (Player Victims Only)|Weakness Level (Non-Player Victims Only)
 -----------------|---------------------|--------------
 1                |1.25                    |1
 2                |2.5                    |1
