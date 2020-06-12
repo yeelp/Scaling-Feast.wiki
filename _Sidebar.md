@@ -8,9 +8,9 @@
 #### [Commands](https://github.com/yeelp/Scaling-Feast/wiki/Commands)
 
 #### Modules
-![](https://raw.githubusercontent.com/squeek502/SpiceOfLife/1.12/resources/assets/spiceoflife/textures/items/bookfoodjournal.png) [The Spice of Life](https://github.com/yeelp/Scaling-Feast/wiki/spiceoflifemodule)
+![](https://raw.githubusercontent.com/squeek502/SpiceOfLife/1.12/resources/assets/spiceoflife/textures/items/bookfoodjournal.png) [The Spice of Life Module](https://github.com/yeelp/Scaling-Feast/wiki/spiceoflifemodule)
 
-![](https://raw.githubusercontent.com/Cazsius/Spice-of-Life-Carrot-Edition/1.14/src/main/resources/assets/solcarrot/textures/items/food_book.png) [Spice of Life: Carrot Edition](https://github.com/yeelp/Scaling-Feast/wiki/solcarrotmodule)
+![](https://raw.githubusercontent.com/Cazsius/Spice-of-Life-Carrot-Edition/1.14/src/main/resources/assets/solcarrot/textures/items/food_book.png) [Spice of Life: Carrot Edition Module](https://github.com/yeelp/Scaling-Feast/wiki/solcarrotmodule)
 
 #### Items
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/heartyshank.png) [Hearty Shank](https://github.com/yeelp/Scaling-Feast/wiki/Hearty-Shank)
@@ -26,8 +26,23 @@
 
 [Gluttony](https://github.com/yeelp/Scaling-Feast/wiki/Gluttony)
 
+[Curse of Deprivation](https://github.com/yeelp/Scaling-Feast/wiki/Curse-of-Deprivation)
+
+[Curse of Laziness](https://github.com/yeelp/Scaling-Feast/wiki/Curse-of-Laziness)
+
+[Curse of Sensitivity](https://github.com/yeelp/Scaling-Feast/wiki/Curse-of-Sensitivity)
 
 #### Potion Effects
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/metabolism.png) [Metabolism](https://github.com/yeelp/Scaling-Feast/wiki/Metabolism)
 
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/ironstomach.png) [Iron Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Stomach)
+
+![](https://github.com/yeelp/Scaling-Feast/blob/master/images/softstomach.png) [Soft Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Soft-Stomach)
+
+![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerplus.png) [Hunger Plus](https://github.com/yeelp/Scaling-Feast/wiki/Hunger-Plus)
+
+![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerminus.png) [Hunger Minus](https://github.com/yeelp/Scaling-Feast/wiki/Hunger-Minus)
+
+![](https://github.com/yeelp/Scaling-Feast/blob/master/images/bloated.png) [Bloated](https://github.com/yeelp/Scaling-Feast/wiki/Bloated)
+
+[Deficiency](https://github.com/yeelp/Scaling-Feast/wiki/Deficiency)
