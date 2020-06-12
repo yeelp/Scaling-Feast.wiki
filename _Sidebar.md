@@ -46,3 +46,9 @@
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/bloated.png) [Bloated](https://github.com/yeelp/Scaling-Feast/wiki/Bloated)
 
 [Deficiency](https://github.com/yeelp/Scaling-Feast/wiki/Deficiency)
+
+#### Attributes
+
+[Max Hunger](https://github.com/yeelp/Scaling-Feast/wiki/Max-Hunger)
+
+[Food Efficiency](https://github.com/yeelp/Scaling-Feast/wiki/Food-Efficiency)
