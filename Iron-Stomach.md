@@ -2,13 +2,13 @@
 **Iron Stomach** is a potion effect added by Scaling Feast. It reduces the rate at which exhaustion increases for the affected player.
 
 ## Effect
-Level | Exhaustion Rate Reduction
+Level | Exhaustion Rate Change
 ------|---------------------
-1 | 20%
-2 | 40%
-3 | 60%
-4 | 80%
-5+ | 100%
+1 | -20%
+2 | -40%
+3 | -60%
+4 | -80%
+5+ | -100%
 
 Since levels 5 and above reduce the rate at which exhaustion increases by 100%, Iron Stomach at a level of 5 or higher will prevent the player's food stats from ever decreasing.
 
