@@ -44,9 +44,10 @@ An enchanted Iron Apple provides Metabolism IV for 20 seconds, restoring 68 hung
 Iron Apples can be eaten even if the player has max hunger. Both Iron Apple variants restore no hunger on their own, only through the Metabolism effect they provide.
 
 ### As a crafting ingredient
+[Hearty Shank](https://github.com/yeelp/Scaling-Feast/wiki/Hearty-Shank)
 
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/heartyshankcrafting.png)
 
 ## Trivia
 
-The Iron Apple was designed as the 'opposite' of the standard Golden Apple. A Golden Apple provides regeneration and replenishes 4 (![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)) hunger, so the Iron Apple instead regenerates hunger and replenishes 4 (![](https://gamepedia.cursecdn.com/minecraft_gamepedia/a/a7/Heart.svg?version=ec922790bb692f7cd07b41e7b2e027b91)![](https://gamepedia.cursecdn.com/minecraft_gamepedia/a/a7/Heart.svg?version=ec922790bb692f7cd07b41e7b2e027b9)) The enchanted Golden Apple gives a stronger regeneration and decreases damage taken, so the enchanted Iron Apple provides a strong Metabolism effect as well as causing exhaustion to increase at a slower rate - effectively reducing the rate at which hunger decreases.
+The Iron Apple was designed as the 'opposite' of the standard Golden Apple. A Golden Apple provides regeneration and replenishes 4 (![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)) hunger, so the Iron Apple instead regenerates hunger and replenishes 4 (![](https://gamepedia.cursecdn.com/minecraft_gamepedia/a/a7/Heart.svg?version=ec922790bb692f7cd07b41e7b2e027b91)![](https://gamepedia.cursecdn.com/minecraft_gamepedia/a/a7/Heart.svg?version=ec922790bb692f7cd07b41e7b2e027b9)) health. The enchanted Golden Apple gives a stronger regeneration and decreases damage taken, so the enchanted Iron Apple provides a strong Metabolism effect as well as causing exhaustion to increase at a slower rate - effectively reducing the rate at which hunger decreases.
