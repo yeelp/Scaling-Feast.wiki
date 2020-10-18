@@ -1,6 +1,6 @@
 A short form reference page.
 
-You can access ScalingFeast stats with CraftTweaker using the `sfStats` getter on an `IPlayer`
+You can access ScalingFeast stats with CraftTweaker using the `sfStats` ZenGetter on an `IPlayer`
 
 #### What can you do with it?
 
