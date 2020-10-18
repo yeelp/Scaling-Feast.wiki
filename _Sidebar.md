@@ -7,6 +7,8 @@
 
 #### [Commands](https://github.com/yeelp/Scaling-Feast/wiki/Commands)
 
+#### [CraftTweaker](https://github.com/yeelp/Scaling-Feast/wiki/CraftTweaker)
+
 #### Modules
 ![](https://raw.githubusercontent.com/squeek502/SpiceOfLife/1.12/resources/assets/spiceoflife/textures/items/bookfoodjournal.png) [The Spice of Life Module](https://github.com/yeelp/Scaling-Feast/wiki/Spice-of-Life-Module)
 
