@@ -2,7 +2,7 @@
 **Bloated** is a potion effect added by Scaling Feast. It acts as the hunger analogue to vanilla's Absorption; adding temporary hunger shanks that appear above the player's hunger in the HUD.
 
 ## Effect
-Upon application of a Bloated effect, the player is immediately granted (4*Bloated effect level) Bloated hunger shanks, which appear above the player's hunger in the HUD. Should the player already have Bloated hunger shanks, any Bloated hunger shanks provided by this potion effects are restored. These temporary hunger shanks behave very similarly the regular hunger. Having Bloated hunger results in the following side-effects:
+Upon application of a Bloated effect, the player is immediately granted 4 (![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)) Bloated hunger shanks per level, which appear above the player's hunger in the HUD. Should the player already have Bloated hunger shanks, any Bloated hunger shanks provided by this potion effects are restored. These temporary hunger shanks behave very similarly the regular hunger. Having Bloated hunger results in the following side-effects:
 
 - If a player's hunger would decrease (and ONLY when it would decrease. Using commands to set food level does not trigger this effect), that player's Bloated hunger will instead decrease by the corresponding amount. Should the Bloated hunger fully deplete, any leftover amount that needs to be deducted will instead come from a player's actual hunger.
 
