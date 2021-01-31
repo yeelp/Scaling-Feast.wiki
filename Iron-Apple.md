@@ -1,5 +1,5 @@
 # Iron Apple
-The **Iron Apple** is a food item that bestows a unique effect upon consumption, as well as healing the player.
+The **Iron Apple** is a food item that bestows unique effects upon consumption, as well as healing the player.
 
 There is also an uncraftable, rare **enchanted Iron Apple** that grants a stronger effect, on top of an additional effect.
 
@@ -37,9 +37,14 @@ Approximately 6.67% of chests will contain 1-2 Iron Apples, whereas 13.3% of che
 ## Usage
 Upon eating any variant of the Iron Apple, the player is immediately healed for 4 (![](https://gamepedia.cursecdn.com/minecraft_gamepedia/a/a7/Heart.svg?version=ec922790bb692f7cd07b41e7b2e027b91)![](https://gamepedia.cursecdn.com/minecraft_gamepedia/a/a7/Heart.svg?version=ec922790bb692f7cd07b41e7b2e027b9)) health.
 
-A regular Iron Apple provides [Metabolism](https://github.com/yeelp/Scaling-Feast/wiki/Metabolism) II for 20 seconds, effectively restoring 16 hunger (![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)) over the full duration of the effect.
+A regular Iron Apple provides the following when consumed:
+- [Metabolism](https://github.com/yeelp/Scaling-Feast/wiki/Metabolism) II for 20 seconds, effectively restoring 16 hunger (![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)) over the full duration of the effect.
+- [Bloated](https://github.com/yeelp/Scaling-Feast/wiki/Bloated) I for 2 minutes, granting 4 (![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)) Bloated shanks.
 
-An enchanted Iron Apple provides Metabolism IV for 20 seconds, restoring 68 hunger (34 x ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)) over the full duration of the effect,  and [Iron Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Stomach) II for 6 minutes, reducing exhaustion by 40%.
+An enchanted Iron Apple provides the following when consumed:
+- Metabolism IV for 20 seconds, restoring 68 hunger (34 x ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)) over the full duration of the effect.
+- Bloated IV for 2 minutes, granting 16 (![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)) Bloated shanks.
+- [Iron Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Stomach) II for 6 minutes, reducing exhaustion by 40%.
 
 Iron Apples can be eaten even if the player has max hunger. Both Iron Apple variants restore no hunger on their own, only through the Metabolism effect they provide.
 
