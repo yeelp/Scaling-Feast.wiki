@@ -13,3 +13,4 @@ The config options are divided into specific categories:
    - `spice of life: carrot edition`: Tweak integration with Spice of Life: Carrot Edition.
 # `food cap`
 - Allow Bloated Overflow Hunger: When a player eats a food value that grants more hunger than they need with this feature enabled, they are given a Bloated status effect whose level is equal to the floor of `(excess food restored/4) - 1`, where the potion effect is 0 indexed (a 'potion level of zero' is actually level 1)
+- Bloated Overflow Duration: how long the Bloated effect from above lasts.
