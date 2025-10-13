@@ -5,7 +5,7 @@ The **Hearty Shank** is an edible item added by Scaling Feast used to increase a
 
 ## Crafting
 
-![](https://github.com/yeelp/Scaling-Feast/blob/master/images/heartyshankcrafting.png)
+![](https://github.com/yeelp/Scaling-Feast/blob/master/images/crafting/crafting_hearty_shank.png)
 
 ## Generation
 
