@@ -14,7 +14,7 @@
 
 ![](https://raw.githubusercontent.com/Cazsius/Spice-of-Life-Carrot-Edition/1.14/src/main/resources/assets/solcarrot/textures/items/food_book.png) [Spice of Life: Carrot Edition Module](https://github.com/yeelp/Scaling-Feast/wiki/solcarrotmodule)
 #### Blocks
-[Exhausting Ore](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting_Ore)
+[Exhausting Ore](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Ore)
 #### Items
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/heartyshank.png) [Hearty Shank](https://github.com/yeelp/Scaling-Feast/wiki/Hearty-Shank)
 
