@@ -16,12 +16,13 @@
 #### Blocks
 [Exhausting Ore](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Ore)
 #### Items
+![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/src/main/resources/assets/scalingfeast/textures/items/exhausting_ingot.png) [Exhausting Nugget](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Ingot)
+
+![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/src/main/resources/assets/scalingfeast/textures/items/exhausting_nugget.png) [Exhausting Nugget](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Ingot)
+
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/heartyshank.png) [Hearty Shank](https://github.com/yeelp/Scaling-Feast/wiki/Hearty-Shank)
 
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/ironapple.png) [Iron Apple](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Apple)
-
-
-![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/src/main/resources/assets/scalingfeast/textures/items/exhausting_nugget.png) [Exhausting Nugget](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Nugget)
 #### Enchantments
 [Famine](https://github.com/yeelp/Scaling-Feast/wiki/Famine)
 
