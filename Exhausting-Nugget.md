@@ -28,4 +28,3 @@ Exhausting Nugget has the id `scalingfeast:exhaustingnugget`. It uses the oredic
 |Version|Notes|
 |:-----:|:----|
 |1.8.0  |Added|
-|1.9.0  |Usable in brewing [Hunger Minus](https://github.com/yeelp/Scaling-Feast/wiki/Hunger-Minus) Potions. Before this, Hunger Minus Potions could not be brewed unless a recipe was added for them using CraftTweaker.
