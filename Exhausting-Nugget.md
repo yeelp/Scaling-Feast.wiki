@@ -14,12 +14,11 @@ Exhausting Nuggets are obtained primarily from crafting.
 |**Exhausting Nugget**|[Jungle Temple](https://minecraft.wiki/w/Jungle_Pyramid)|Chest|1-6|20%|0.7|
 
 ### Usage
-Exhausting nuggets can be crafted back into ingots or brewed into [Hunger Minus](https://github.com/yeelp/Scaling-Feast/wiki/Hunger-Minus) potions.
-
 #### Crafting
 |Name|Ingredients|Recipe|Notes|
 |:--:|:----------|:----:|:----|
 |[Exhausting Ingot](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Ingot)|9 **Exhausting Nuggets**|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/crafting/crafting_exhausting_ingot.png)|—|
+|[Exhausting Potato](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Potato)|8 **Exhausting Nuggets** + [Potato](https://minecraft.wiki/w/Potato)/[Poisonous Potato](https://minecraft.wiki/w/Poisonous_Potato)|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/crafting/crafting_exhausting_potato.gif)|—|
 
 #### Brewing
 |Name|Ingredients|Recipe|Potency|Duration|
@@ -33,3 +32,4 @@ Exhausting Nugget has the id `scalingfeast:exhaustingnugget`. It uses the oredic
 |Version|Notes|
 |:-----:|:----|
 |1.8.0  |Added|
+|1.9.0  |Now used in crafting [Exhausting Potato](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Potato)|
