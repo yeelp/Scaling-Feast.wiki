@@ -11,11 +11,11 @@ Exhausting Ore has the same hardness for both variants (8).
 
 |Material|Breaking Time (seconds)|Can Harvest?|
 |:-------|:---------------------:|:----------:|
-|Default | 12.3 | ❌ |
-|Wooden  | 6.3  | ❌ |
-|Stone   | 3.3  | ❌ |
-|Iron    | 2.3  | ✔️ |
-|Diamond | 1.8  | ✔️ |
+|Default | 12 | ❌ |
+|Wooden  | 6  | ❌ |
+|Stone   | 3  | ❌ |
+|Iron    | 2  | ✔️ |
+|Diamond | 1.5  | ✔️ |
 
 When broken, Exhausting Ore gives the player 6 exhaustion, which under normal circumstances, equates to 1 and a half points of hunger lost.
 
