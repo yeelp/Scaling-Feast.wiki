@@ -23,6 +23,7 @@ Exhausting Ingots are primarily obtained from smelting.
 #### Crafting
 |Name|Ingredients|Recipe|Notes|
 |:--:|:----------|:----:|:----|
+|[Exhausting Apple](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Apple)|8 **Exhausting Ingots** + [Apple](https://minecraft.wiki/w/Apple)|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/crafting/crafting_exhausting_apple.png)|—|
 |[Exhausting Block](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Block)|9 **Exhausting Ingots**|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/crafting/crafting_exhausting_block.png)|—|
 |9 [Exhausting Nuggets](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Nugget)|**Exhausting Ingot**|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/crafting/crafting_exhausting_nuggets.png)|Shapeless|
 
