@@ -1,4 +1,4 @@
-Exhausting Ingot is an ingot item added by Scaling Feast.
+**Exhausting Ingot** is an ingot item added by Scaling Feast.
 
 ### Obtaining
 Exhausting Ingots are primarily obtained from smelting.
