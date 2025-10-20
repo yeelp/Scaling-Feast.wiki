@@ -1,6 +1,6 @@
-Exhausting Ore is an ore block that comes in two variants:
-- Exhausting Stone, which generates in the Overworld.
-- Exhausting Netherrack, which generates in the Nether.
+**Exhausting Ore** is an ore block that comes in two variants:
+- **Exhausting Stone**, which generates in the Overworld.
+- **Exhausting Netherrack**, which generates in the Nether.
 
 ### Obtaining
 
