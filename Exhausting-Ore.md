@@ -41,7 +41,7 @@ The only use of Exhausting Ore is as a smelting ingredient.
 |[Exhausting Ingot](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Ingot)|**Exhausting Stone**/**Exhausting Netherrack** + Any [fuel](https://minecraft.wiki/w/Fuel)|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/smelting/smelting_ingots.gif)|0.8 XP|
 
 ### Details
-Exhausting Ore has the ID `scalingfeast:exhaustingore`. It has two metadata values: 0 and 1. 0 refers to the Exhausting Stone variant and 1 refers to the Exhausting Netherrack variant.
+Exhausting Ore has the ID `scalingfeast:exhaustingore`. It has two metadata values: 0 and 1. 0 refers to the Exhausting Stone variant and 1 refers to the Exhausting Netherrack variant. It uses the oredict `oreExhausting`.
 
 ### History
 |Version|Notes|
