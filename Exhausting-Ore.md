@@ -7,17 +7,17 @@ Exhausting Ore is an ore block that comes in two variants:
 #### Breaking
 Exhausting Ore can be mined with an iron pickaxe or better. When mined, it drops itself.
 
-Exhausting Ore has the same hardness for both variants (8).
+Exhausting Ore has the same hardness for both variants (8), which is twice that of [Cobweb](https://minecraft.wiki/w/Cobweb). It has a blast resistance of 40, which puts it below all fluids but higher than any other destructible blocks. A [Minecart with TNT](https://minecraft.wiki/w/Minecart_with_TNT) moving at maximum speed can destroy Exhausting Ore when blown up, though the chance is unlikely.
 
 |Material|Breaking Time (seconds)|Can Harvest?|
 |:-------|:---------------------:|:----------:|
-|Default | 12 | ❌ |
-|Wooden  | 6  | ❌ |
-|Stone   | 3  | ❌ |
+|Default | 40 | ❌ |
+|Wooden  | 20  | ❌ |
+|Stone   | 10  | ❌ |
 |Iron    | 2  | ✔️ |
 |Diamond | 1.5  | ✔️ |
 
-When broken, Exhausting Ore gives the player 6 exhaustion, which under normal circumstances, equates to 1 and a half points of hunger lost.
+When broken, Exhausting Ore gives the player 6 exhaustion, which under normal circumstances, equates to 1.5 (![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerhalf.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)) points of hunger lost.
 
 #### Natural Generation
 
@@ -30,7 +30,7 @@ Under the default configurations, Exhausting Stone generates only in biomes with
 Exhausting Netherrack generates in the Nether at any y level in veins of 0-15.
 
 ### Properties
-Players receive 50% more exhaustion from any sources while standing on Exhaustion Ore.
+Players receive 50% more exhaustion from any sources while standing on Exhausting Ore.
 
 ### Usage
 The only use of Exhausting Ore is as a smelting ingredient.
