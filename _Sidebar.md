@@ -20,6 +20,8 @@
 
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/ironapple.png) [Iron Apple](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Apple)
 
+
+![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/src/main/resources/assets/scalingfeast/textures/items/exhausting_nugget.png) [Exhausting Nugget](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Nugget)
 #### Enchantments
 [Famine](https://github.com/yeelp/Scaling-Feast/wiki/Famine)
 
