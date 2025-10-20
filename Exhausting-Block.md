@@ -15,6 +15,7 @@ Exhausting Block has a hardness of 6.
 
 When broken, Exhausting Blocks gives the player exhaustion equal to 25% of their maximum exhaustion (which by default is 1 point of exhaustion).
 
+#### Crafting
 |Name|Ingredients|Recipe|Notes|
 |:--:|:----------|:----:|:----|
 |**Exhausting Block**|9 [Exhausting Ingots](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Ingot)|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/crafting/crafting_exhausting_block.png)|—|
