@@ -1,14 +1,15 @@
 Exhausting Block is a storage block added by Scaling Feast to store large quantities of [Exhausting Ingots](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Ingot).
 
 ### Obtaining
+#### Breaking
 Exhausting Blocks can be mined with a stone pickaxe or better. When mined, it drops itself.
 
-Exhausting Block has a hardness of 6.
+Exhausting Block has a hardness of 6, making it slightly harder than a [Block of Diamond](https://minecraft.wiki/w/Block_of_Diamond). It has a blast resistance of 30, which allows it to be destroyed by the explosion a [Wither](https://minecraft.wiki/w/Wither) creates when spawning, though very unlikely.
 
 |Material|Breaking Time (seconds)|Can Harvest?|
 |:-------|:---------------------:|:----------:|
-|Default | 9 | ❌ |
-|Wooden  | 4.5  | ❌ |
+|Default | 30 | ❌ |
+|Wooden  | 15  | ❌ |
 |Stone   | 2.25  | ✔️ |
 |Iron    | 1.5  | ✔️ |
 |Diamond | 1.15  | ✔️ |
