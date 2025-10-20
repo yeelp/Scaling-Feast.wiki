@@ -20,3 +20,12 @@ Exhausting nuggets can be crafted back into ingots or brewed into [Hunger Minus]
 |Name|Ingredients|Recipe|Potency|Duration|
 |:--:|:----------|:----:|:-----:|:------:|
 |[Hunger Minus](https://github.com/yeelp/Scaling-Feast/wiki/Hunger-Minus) Potion|1 **Exhausting Nugget** + [Thick Potion](https://minecraft.wiki/w/Thick_Potion)|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/Brewing_hunger_minus.png)|I|2:00|
+
+### Details
+Exhausting Nugget has the id `scalingfeast:exhaustingnugget`. It uses the oredict `nuggetExhausting`.
+
+### History
+|Version|Notes|
+|:-----:|:----|
+|1.8.0  |Added|
+|1.9.0  |Usable in brewing [Hunger Minus](https://github.com/yeelp/Scaling-Feast/wiki/Hunger-Minus) Potions. Before this, Hunger Minus Potions could not be brewed unless a recipe was added for them using CraftTweaker.
