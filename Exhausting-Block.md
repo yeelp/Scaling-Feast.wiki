@@ -1,4 +1,4 @@
-Exhausting Block is a storage block added by Scaling Feast to store large quantities of [Exhausting Ingots](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Ingot).
+**Exhausting Block** is a storage block added by Scaling Feast to store large quantities of [Exhausting Ingots](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Ingot).
 
 ### Obtaining
 #### Breaking
