@@ -1,4 +1,4 @@
-Exhausting Nugget is a material item added by Scaling Feast. It is used in primarily in brewing.
+**Exhausting Nugget** is a material item added by Scaling Feast. It is used in primarily in brewing.
 
 ### Obtaining
 Exhausting Nuggets are obtained primarily from crafting.
