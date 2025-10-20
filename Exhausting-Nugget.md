@@ -6,7 +6,7 @@ Exhausting Nuggets are obtained exclusively from crafting.
 #### Crafting
 |Name|Ingredients|Recipe|Notes|
 |:--:|:----------|:----:|:----|
-|9 **Exhausting Nuggets**|1 [Exhausting Ingot](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Ingot)|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/crafting/crafting_exhausting_nuggets.png)|Shapeless|
+|9 **Exhausting Nuggets**|[Exhausting Ingot](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Ingot)|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/crafting/crafting_exhausting_nuggets.png)|Shapeless|
 
 ### Usage
 Exhausting nuggets can be crafted back into ingots or brewed into [Hunger Minus](https://github.com/yeelp/Scaling-Feast/wiki/Hunger-Minus) potions.
