@@ -14,6 +14,10 @@ Exhausting Ingots are primarily obtained from smelting.
 |:--:|:----------|:----:|:-:|
 |**Exhausting Ingot**|[Exhausting Stone/Exhausting Netherrack](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Ore) + Any [fuel](https://minecraft.wiki/w/Fuel)|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/smelting/smelting_ingots.gif)|0.8 XP|
 
+#### Generated Loot
+|Loot|Structure|Container|Quantity|Chance|Average Yield|
+|:---|:-------:|:-------:|:------:|:----:|:-----:|
+|**Exhausting Ingot**|[Desert Pyramid](https://minecraft.wiki/w/Desert_Pyramid)|Chest|1-3|20%|0.4
 
 ### Usage
 #### Crafting
