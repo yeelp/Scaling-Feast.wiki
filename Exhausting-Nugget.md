@@ -12,6 +12,7 @@ Exhausting Nuggets are obtained primarily from crafting.
 |Loot|Structure|Container|Quantity|Chance|Average Yield|
 |:---|:-------:|:-------:|:------:|:----:|:-----------:|
 |**Exhausting Nugget**|[Jungle Temple](https://minecraft.wiki/w/Jungle_Pyramid)|Chest|1-6|20%|0.7|
+|**Exhausting Nugget**|[Simple Dungeon](https://minecraft.wiki/w/Monster_Room)|Chest|2-4|16.67%|0.5
 
 ### Usage
 #### Crafting
