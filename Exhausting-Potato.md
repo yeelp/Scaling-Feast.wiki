@@ -15,7 +15,7 @@ One of the useful upsides of Exhausting Potatoes is their ability to be brewed i
 |Name|Ingredients|Recipe|Potency|Duration|
 |:--:|:----------|:----:|:-----:|:------:|
 |[Awkward Potion](https://minecraft.wiki/w/Awkward_Potion)|**Exhausting Potato** + [Water Bottle](https://minecraft.wiki/w/Water_Bottle)|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/Brewing_awkward.png)|N/A|N/A|
-|[Deficiency Potion](https://github.com/yeelp/Scaling-Feast/wiki/Deficiency)|**Exhausting Potato** + [Thick Potion](https://minecraft.wiki/w/Thick_Potion)|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/Brewing_deficiency.png)|IV|N/A|
+|[Deficiency](https://github.com/yeelp/Scaling-Feast/wiki/Deficiency) Potion|**Exhausting Potato** + [Thick Potion](https://minecraft.wiki/w/Thick_Potion)|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/Brewing_deficiency.png)|IV|N/A|
 
 ### Details
 Exhausting Potato has the id `scalingfeast:exhaustingpotato`.
