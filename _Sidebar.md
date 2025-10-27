@@ -27,6 +27,7 @@
 
 ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/src/main/resources/assets/scalingfeast/textures/items/exhausting_potato.png) [Exhausting Potato](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Potato)
 
+![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/src/main/resources/assets/scalingfeast/textures/items/heartyfeast.png) [Hearty Feast](https://github.com/yeelp/Scaling-Feast/wiki/Hearty-Feast)
 
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/heartyshank.png) [Hearty Shank](https://github.com/yeelp/Scaling-Feast/wiki/Hearty-Shank)
 
