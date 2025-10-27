@@ -3,7 +3,7 @@ The **Exhausting Potato** is a craftable food item added by Scaling Feast. When 
 ### Obtaining
 #### Crafting
 |Name|Ingredients|Recipe|Notes|
-|:--:|:---------:|:----:|:----|
+|:--:|:----------|:----:|:----|
 |**Exhausting Potato**|8 [Exhausting Nuggets](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Nugget) + [Potato](https://minecraft.wiki/w/Potato)/[Poisonous Potato](https://minecraft.wiki/w/Poisonous_Potato)|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/crafting/crafting_exhausting_potato.gif)|Technically separate recipes|
 
 ### Usage
