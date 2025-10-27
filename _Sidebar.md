@@ -18,6 +18,9 @@
 
 [Exhausting Ore](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Ore)
 #### Items
+![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/src/main/resources/assets/scalingfeast/textures/items/exhausting_apple.png) [Exhausting Apple](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Apple)
+
+
 ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/src/main/resources/assets/scalingfeast/textures/items/exhausting_ingot.png) [Exhausting Ingot](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Ingot)
 
 ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/src/main/resources/assets/scalingfeast/textures/items/exhausting_nugget.png) [Exhausting Nugget](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Nugget)
