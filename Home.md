@@ -1,5 +1,5 @@
 # Welcome!
-![](https://github.com/yeelp/Scaling-Feast/blob/master/images/banner-alt.png)
+![](https://github.com/yeelp/Scaling-Feast/blob/master/images/sflogo2.png)
 
 Welcome to the Scaling Feast Wiki! This wiki will be regularly updated to document exact details on features added by this mod. Check one of the pages on the side to get started, or read up on generic information about the mod below.
 
