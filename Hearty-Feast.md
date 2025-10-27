@@ -1,4 +1,4 @@
-Hearty Feast is a cake item added by Scaling Feast. It restores one seventh of the player's max hunger when eating it.
+**Hearty Feast** is a cake item added by Scaling Feast. It restores one seventh of the player's max hunger when eating it.
 
 ### Obtaining
 #### Crafting
