@@ -42,7 +42,7 @@ Iron Apples can be eaten even if the player has max hunger. Both Iron Apple vari
 #### Crafting
 |Name|Ingredients|Recipe|Notes|
 |:--:|:----------|:----:|:----|
-|[Hearty Shank](https://github.com/yeelp/Scaling-Feast/wiki/Hearty-Shank)| [Bone](https://minecraft.wiki/w/Bone) + [Cooked Porkchop](https://minecraft.wiki/w/Cooked_Porkchop) + [Clownfish](https://minecraft.wiki/w/Tropical_Fish_(item)) + [Beetroot Soup](https://minecraft.wiki/w/Beetroot_Soup) + [Rabbit Stew](https://minecraft.wiki/w/Rabbit_Stew) + [Cake](https://minecraft.wiki/w/Cake) + **Iron Apple** |![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/crafting/crafting_hearty_shank.png)|Can be mirrored
+|[Hearty Shank](https://github.com/yeelp/Scaling-Feast/wiki/Hearty-Shank)| [Bone](https://minecraft.wiki/w/Bone) + [Cooked Porkchop](https://minecraft.wiki/w/Cooked_Porkchop) + [Clownfish](https://minecraft.wiki/w/Tropical_Fish_(item)) + [Beetroot Soup](https://minecraft.wiki/w/Beetroot_Soup) + [Rabbit Stew](https://minecraft.wiki/w/Rabbit_Stew) + [Cake](https://minecraft.wiki/w/Cake) + **Iron Apple** |![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/crafting/crafting_hearty_shank.png)|Can be mirrored. The Enchanted Iron Apple can not be used.
 
 ### Trivia
 
