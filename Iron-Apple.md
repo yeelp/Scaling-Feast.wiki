@@ -44,6 +44,9 @@ Iron Apples can be eaten even if the player has max hunger. Both Iron Apple vari
 |:--:|:----------|:----:|:----|
 |[Hearty Shank](https://github.com/yeelp/Scaling-Feast/wiki/Hearty-Shank)| [Bone](https://minecraft.wiki/w/Bone) + [Cooked Porkchop](https://minecraft.wiki/w/Cooked_Porkchop) + [Clownfish](https://minecraft.wiki/w/Tropical_Fish_(item)) + [Beetroot Soup](https://minecraft.wiki/w/Beetroot_Soup) + [Rabbit Stew](https://minecraft.wiki/w/Rabbit_Stew) + [Cake](https://minecraft.wiki/w/Cake) + **Iron Apple** |![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/crafting/crafting_hearty_shank.png)|Can be mirrored. The Enchanted Iron Apple can not be used.
 
+### Details
+The regular Iron Apple has an item id of `scalingfeast:ironapple`. The Enchanted Iron Apple has a separate item id: `scalingfeast:enchantedironapple`.
+
 ### Trivia
 
 The Iron Apple was designed as the 'opposite' of the standard Golden Apple. A Golden Apple provides regeneration and replenishes 4 (![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerfull.png)) hunger, so the Iron Apple instead regenerates hunger and replenishes 4 (![](https://gamepedia.cursecdn.com/minecraft_gamepedia/a/a7/Heart.svg?version=ec922790bb692f7cd07b41e7b2e027b91)![](https://gamepedia.cursecdn.com/minecraft_gamepedia/a/a7/Heart.svg?version=ec922790bb692f7cd07b41e7b2e027b9)) health. The enchanted Golden Apple gives a stronger regeneration and decreases damage taken, so the enchanted Iron Apple provides a strong Metabolism effect as well as causing exhaustion to increase at a slower rate - effectively reducing the rate at which hunger decreases.
