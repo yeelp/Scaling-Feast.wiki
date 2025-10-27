@@ -20,6 +20,9 @@ One of the useful upsides of Exhausting Potatoes is their ability to be brewed i
 ### Details
 Exhausting Potato has the id `scalingfeast:exhaustingpotato`.
 
+### Trivia
+The Exhausting Potato was mainly designed as a counterpart to the [Golden Carrot](https://minecraft.wiki/w/Golden_Carrot), but instead of being the best food item in terms of saturation restored per food point, the Exhausting Potato is by far the worst food item, since it reduces hunger instead of restoring it. It does however, have useful brewing recipes, similar to the Golden Carrot.
+
 ### History
 |Version|Notes|
 |:-----:|:----|
