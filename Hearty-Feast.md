@@ -14,6 +14,12 @@ In addition, the player receives [Iron Stomach](https://github.com/yeelp/Scaling
 #### Piston Interactivity
 Hearty Feasts are broken when pushed by pistons and drop nothing.
 
+### Details
+Hearty Feast has the id `scalingfeast:heartyfeast` for both the item and block.
+
+### Trivia
+The Hearty Feast is designed after a meat pie.
+
 ### History
 |Version|Notes|
 |:-----:|:----|
