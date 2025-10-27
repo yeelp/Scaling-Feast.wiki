@@ -24,4 +24,5 @@ The Hearty Feast is designed after a meat pie.
 |Version|Notes|
 |:-----:|:----|
 |1.3.0|Added|
+|1.5.0|Now has a configurable hard cap to the amount of hunger a single Hearty Feast slice can restore. The default is still unbounded|
 |1.8.0|Hearty Feast now grants a configurable [Iron Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Stomach) I effect when used
