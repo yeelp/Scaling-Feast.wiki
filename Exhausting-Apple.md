@@ -25,6 +25,9 @@ E.g. The config is set up in such a way so that players can only increase their 
 |:----------------|:----:|:---:|:----|
 |`scalingfeast:hunger_decrease`|1.0|1.0|Is just a reversed version of `scalingfeast:hunger_increase`|
 
+### Details
+Exhausting Apple has the id `scalingfeast:exhaustingapple`.
+
 ### History
 |Version|Notes|
 |:-----:|:----|
