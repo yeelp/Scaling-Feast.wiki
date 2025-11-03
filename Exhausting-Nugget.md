@@ -24,7 +24,7 @@ Exhausting Nuggets are obtained primarily from crafting.
 #### Brewing
 |Name|Ingredients|Recipe|Potency|Duration|
 |:--:|:----------|:----:|:-----:|:------:|
-|[Hunger Minus](https://github.com/yeelp/Scaling-Feast/wiki/Hunger-Minus) Potion|**Exhausting Nugget** + [Thick Potion](https://minecraft.wiki/w/Thick_Potion)|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/Brewing_hunger_minus.png)|IV|2:00|
+|Potion of [Hunger Loss](https://github.com/yeelp/Scaling-Feast/wiki/Hunger-Minus)|**Exhausting Nugget** + [Thick Potion](https://minecraft.wiki/w/Thick_Potion)|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/Brewing_hunger_minus.png)|IV|2:00|
 |[Mundane Potion](https://minecraft.wiki/w/Mundane_Potion)|**Exhausting Nugget** + [Water Bottle](https://minecraft.wiki/w/Water_Bottle)|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/Brewing_mundane_exhausting_nugget.png)|N/A|N/A|
 
 ### Details
