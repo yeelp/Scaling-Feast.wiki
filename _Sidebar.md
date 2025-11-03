@@ -54,6 +54,8 @@
 
 ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/potion_bloated.png) [Potion of Bloating](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Bloating)
 
+![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/potion_deficiency.png) [Potion of Deficiency](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Deficiency)
+
 #### Potion Effects
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/metabolism.png) [Metabolism](https://github.com/yeelp/Scaling-Feast/wiki/Metabolism)
 
