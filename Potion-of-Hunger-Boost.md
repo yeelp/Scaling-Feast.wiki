@@ -23,8 +23,9 @@ For the table below, Extended Duration corresponds to the duration of the potion
 |Enhanced Splash Potion| 1:30 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/hungerplus.png)[Hunger Plus](https://github.com/yeelp/Scaling-Feast/wiki/Hunger-Plus) VIII | Same as potion counterpart.|
 |Lingering Potion| 0:45 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/hungerplus.png)[Hunger Plus](https://github.com/yeelp/Scaling-Feast/wiki/Hunger-Plus) VI | Same as potion counterpart.|
 |Extended Lingering Potion| 1:30 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/hungerplus.png)[Hunger Plus](https://github.com/yeelp/Scaling-Feast/wiki/Hunger-Plus) VI |Same as potion counterpart. |
-|Enhanced Lingering Potion| 0:22 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/hungerplus.png)[Hunger Plus](https://github.com/yeelp/Scaling-Feast/wiki/Hunger-Plus) VIII | Same as potion counterpart.|
+|Enhanced Lingering Potion| 0:22† | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/hungerplus.png)[Hunger Plus](https://github.com/yeelp/Scaling-Feast/wiki/Hunger-Plus) VIII | Same as potion counterpart.|
 
+† Minecraft displays 22 seconds, but the actual duration is 22.5 seconds.
 #### Brewing
 Potion of Hunger Boost is a base for brewing [Potion of Hunger Loss](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Hunger-Loss).
 
@@ -37,10 +38,13 @@ Lingering Potions of Hunger Boost can be crafting into [Arrows of Hunger Boost](
 
 |Base Potion Used|Tipped Arrow Duration|Tipped Arrow Potency|
 |:--------------:|:-------------------:|:------------------:|
-|**Lingering Potion of Hunger Boost**| 0:22 | VI |
+|**Lingering Potion of Hunger Boost**| 0:22† | VI |
 |**Extended Lingering Potion of Hunger Boost** | 0:45 | VI |
-|**Enhanced Lingering Potion of Hunger Boost** | 0:11 | VIII |
+|**Enhanced Lingering Potion of Hunger Boost** | 0:11†† | VIII |
 
+† Minecraft displays 22 seconds, but the actual duration is 22.5 seconds.
+
+†† Minecraft displays 11 seconds, but the actual duration is 11.75 seconds.
 ### History
 |Version|Notes|
 |:-----:|:----|
