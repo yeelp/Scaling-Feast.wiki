@@ -60,6 +60,8 @@
 
 ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/potion_hunger_plus.png) [Potion of Hunger Boost](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Hunger-Boost)
 
+![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/potion_hunger_minus.png) [Potion of Hunger Loss](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Hunger-Loss)
+
 #### Potion Effects
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/metabolism.png) [Metabolism](https://github.com/yeelp/Scaling-Feast/wiki/Metabolism)
 
