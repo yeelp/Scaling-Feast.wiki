@@ -8,19 +8,19 @@ For the table below, Extended Duration corresponds to the duration of the potion
 
 |Name|Ingredients|Recipe|Potency|Duration|Extended Duration|Enhanced Potency|Enhanced Duration|
 |:--:|:----------|:----:|:-----:|:------:|:---------------:|:--------------:|:---------------:|
-|**Potion of Deficiency**|[Exhausting Potato](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Potato) + [Thick Potion](https://minecraft.wiki/w/Thick_Potion)|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/Brewing_deficiency.png)| IV | N/A | N/A | VII | N/A |
-|**Potion of Deficiency**|[Fermented Spider Eye](https://minecraft.wiki/w/Fermented_Spider_Eye) + [Saturation](https://minecraft.wiki/w/Saturation_(effect)) Potion|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/Brewing_deficiency_inversion.png)| IV | N/A | N/A | VII | N/A |
+|**Potion of Deficiency**|[Exhausting Potato](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Potato) + [Thick Potion](https://minecraft.wiki/w/Thick_Potion)|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/Brewing_deficiency.png)| IV | N/A | N/A | VIII | N/A |
+|**Potion of Deficiency**|[Fermented Spider Eye](https://minecraft.wiki/w/Fermented_Spider_Eye) + [Saturation](https://minecraft.wiki/w/Saturation_(effect)) Potion|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/Brewing_deficiency_inversion.png)| IV | N/A | N/A | VIII | N/A |
 
 ### Usage
 #### Effect
 |Potion type|Duration|Effect|Description|
 |:---------:|:------:|:----:|:----------|
 |Potion| N/A | [Deficiency](https://github.com/yeelp/Scaling-Feast/wiki/Deficiency) IV | Causes the player to lose 4 (![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerempty.png)![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerempty.png)) hunger. |
-|Enhanced Potion| N/A | [Deficiency](https://github.com/yeelp/Scaling-Feast/wiki/Deficiency) VII | Causes the player to lose 7 (![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerempty.png)![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerempty.png)![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerempty.png)![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerhalf.png)) hunger.|
+|Enhanced Potion| N/A | [Deficiency](https://github.com/yeelp/Scaling-Feast/wiki/Deficiency) VIII | Causes the player to lose 7 (![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerempty.png)![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerempty.png)![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerempty.png)![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerhalf.png)) hunger.|
 |Splash Potion| N/A | [Deficiency](https://github.com/yeelp/Scaling-Feast/wiki/Deficiency) IV | Same as potion counter part. |
-|Enhanced Splash Potion| N/A | [Deficiency](https://github.com/yeelp/Scaling-Feast/wiki/Deficiency) VII |Same as potion counter part. |
+|Enhanced Splash Potion| N/A | [Deficiency](https://github.com/yeelp/Scaling-Feast/wiki/Deficiency) VIII |Same as potion counter part. |
 |Lingering Potion| N/A | [Deficiency](https://github.com/yeelp/Scaling-Feast/wiki/Deficiency) IV |Same as potion counter part. |
-|Enhanced Lingering Potion| N/A | [Deficiency](https://github.com/yeelp/Scaling-Feast/wiki/Deficiency) VII |Same as potion counter part. |
+|Enhanced Lingering Potion| N/A | [Deficiency](https://github.com/yeelp/Scaling-Feast/wiki/Deficiency) VIII |Same as potion counter part. |
 
 #### Brewing
 If Scaling Feast finds [Saturation](https://minecraft.wiki/w/Saturation_(effect)) potions registered, it will add brewing recipes to turn Potions of Deficiency into Saturation potions using a [Fermented Spider Eye](https://minecraft.wiki/w/Fermented_Spider_Eye).
@@ -30,7 +30,7 @@ Lingering Potions of Deficiency can be crafting into [Arrows of Deficiency](http
 |Base Potion Used|Tipped Arrow Duration|Tipped Arrow Potency|
 |:--------------:|:-------------------:|:------------------:|
 |**Lingering Potion of Deficiency**| N/A | IV |
-|**Enhanced Lingering Potion of Deficiency** | N/A | VII |
+|**Enhanced Lingering Potion of Deficiency** | N/A | VIII |
 
 ### History
 |Version|Notes|
