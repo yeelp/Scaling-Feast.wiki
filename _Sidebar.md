@@ -47,6 +47,9 @@
 
 [Curse of Sensitivity](https://github.com/yeelp/Scaling-Feast/wiki/Curse-of-Sensitivity)
 
+#### Potions
+![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/potion_metabolism.png) [Metabolic Potion](https://github.com/yeelp/Scaling-Feast/wiki/Metabolic-Potion)
+
 #### Potion Effects
 ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/metabolism.png) [Metabolism](https://github.com/yeelp/Scaling-Feast/wiki/Metabolism)
 
