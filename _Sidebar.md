@@ -48,6 +48,8 @@
 [Curse of Sensitivity](https://github.com/yeelp/Scaling-Feast/wiki/Curse-of-Sensitivity)
 
 #### Potions
+![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/potion_iron_stomach.png) [Energetic Potion](https://github.com/yeelp/Scaling-Feast/wiki/Energetic-Potion)
+
 ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/potion_metabolism.png) [Metabolic Potion](https://github.com/yeelp/Scaling-Feast/wiki/Metabolic-Potion)
 
 ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/potion_bloated.png) [Potion of Bloating](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Bloating)
