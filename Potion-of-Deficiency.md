@@ -16,7 +16,7 @@ For the table below, Extended Duration corresponds to the duration of the potion
 |Potion type|Duration|Effect|Description|
 |:---------:|:------:|:----:|:----------|
 |Potion| N/A | [Deficiency](https://github.com/yeelp/Scaling-Feast/wiki/Deficiency) IV | Causes the player to lose 4 (![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerempty.png)![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerempty.png)) hunger. |
-|Enhanced Potion| N/A | [Deficiency](https://github.com/yeelp/Scaling-Feast/wiki/Deficiency) VIII | Causes the player to lose 7 (![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerempty.png)![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerempty.png)![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerempty.png)![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerhalf.png)) hunger.|
+|Enhanced Potion| N/A | [Deficiency](https://github.com/yeelp/Scaling-Feast/wiki/Deficiency) VIII | Causes the player to lose 8 (![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerempty.png)![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerempty.png)![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerempty.png)![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerempty.png)) hunger.|
 |Splash Potion| N/A | [Deficiency](https://github.com/yeelp/Scaling-Feast/wiki/Deficiency) IV | Same as potion counter part. |
 |Enhanced Splash Potion| N/A | [Deficiency](https://github.com/yeelp/Scaling-Feast/wiki/Deficiency) VIII |Same as potion counter part. |
 |Lingering Potion| N/A | [Deficiency](https://github.com/yeelp/Scaling-Feast/wiki/Deficiency) IV |Same as potion counter part. |
