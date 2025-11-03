@@ -12,15 +12,15 @@ For the table below, Extended Duration corresponds to the duration of the potion
 #### Effect
 |Potion type|Duration|Effect|Description|
 |:---------:|:------:|:----:|:----------|
-|Potion| 2:00 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/softstomach.png)[Soft Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Soft-Stomach) I | |
-|Extended Potion| 4:00 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/softstomach.png)[Soft Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Soft-Stomach) I | |
-|Enhanced Potion| 1:00 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/softstomach.png)[Soft Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Soft-Stomach) II | |
-|Splash Potion| 2:00 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/softstomach.png)[Soft Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Soft-Stomach) I | |
-|Extended Splash Potion| 4:00 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/softstomach.png)[Soft Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Soft-Stomach) I | |
-|Enhanced Splash Potion| 1:00 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/softstomach.png)[Soft Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Soft-Stomach) II | |
-|Lingering Potion| 0:30 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/softstomach.png)[Soft Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Soft-Stomach) I | |
-|Extended Lingering Potion| 1:00 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/softstomach.png)[Soft Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Soft-Stomach) I | |
-|Enhanced Lingering Potion| 0:15 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/softstomach.png)[Soft Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Soft-Stomach) II | |
+|Potion| 2:00 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/softstomach.png)[Soft Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Soft-Stomach) I | Increases exhaustion by 20%. |
+|Extended Potion| 4:00 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/softstomach.png)[Soft Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Soft-Stomach) I | Same as regular counterpart. |
+|Enhanced Potion| 1:00 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/softstomach.png)[Soft Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Soft-Stomach) II | Increases exhaustion by 40%. |
+|Splash Potion| 2:00 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/softstomach.png)[Soft Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Soft-Stomach) I | Same as potion counterpart.|
+|Extended Splash Potion| 4:00 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/softstomach.png)[Soft Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Soft-Stomach) I | Same as potion counterpart.|
+|Enhanced Splash Potion| 1:00 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/softstomach.png)[Soft Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Soft-Stomach) II |Same as potion counterpart. |
+|Lingering Potion| 0:30 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/softstomach.png)[Soft Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Soft-Stomach) I | Same as potion counterpart.|
+|Extended Lingering Potion| 1:00 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/softstomach.png)[Soft Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Soft-Stomach) I |Same as potion counterpart. |
+|Enhanced Lingering Potion| 0:15 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/softstomach.png)[Soft Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Soft-Stomach) II | Same as potion counterpart.|
 
 #### Brewing
 Potion of Fatiguing is a base for brewing [Energetic Potion](https://github.com/yeelp/Scaling-Feast/wiki/Energetic-Potion).
