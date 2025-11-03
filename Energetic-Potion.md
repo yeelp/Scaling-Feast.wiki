@@ -20,10 +20,13 @@ For the table below, Extended Duration corresponds to the duration of the potion
 |Splash Potion| 2:30 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/ironstomach.png)[Iron Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Stomach) I | Same as potion counterpart.|
 |Extended Splash Potion| 5:00 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/ironstomach.png)[Iron Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Stomach) I | Same as potion counterpart.|
 |Enhanced Splash Potion| 1:25 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/ironstomach.png)[Iron Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Stomach) II |Same as potion counterpart. |
-|Lingering Potion| 0:37 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/ironstomach.png)[Iron Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Stomach) I | Same as potion counterpart.|
+|Lingering Potion| 0:37† | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/ironstomach.png)[Iron Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Stomach) I | Same as potion counterpart.|
 |Extended Lingering Potion| 1:25 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/ironstomach.png)[Iron Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Stomach) I | Same as potion counterpart.|
-|Enhanced Lingering Potion| 0:18 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/ironstomach.png)[Iron Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Stomach) II |Same as potion counterpart. |
+|Enhanced Lingering Potion| 0:18†† | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/ironstomach.png)[Iron Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Stomach) II |Same as potion counterpart. |
 
+† Minecraft displays 37 seconds, but the actual duration is 37.5 seconds.
+
+†† Minecraft displays 18 seconds, but the actual duration is 18.75 seconds.
 #### Brewing
 Energetic Potion is a base for brewing [Potion of Fatiguing](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Fatiguing).
 
@@ -36,10 +39,15 @@ Lingering Energetic Potions can be crafting into [Energetic Arrows](https://mine
 
 |Base Potion Used|Tipped Arrow Duration|Tipped Arrow Potency|
 |:--------------:|:-------------------:|:------------------:|
-|**Lingering Energetic Potion**| 0:18 | I |
-|**Extended Lingering Energetic Potion** | 0:37 | I |
-|**Enhanced Lingering Energetic Potion** | 0:09 | II |
+|**Lingering Energetic Potion**| 0:18† | I |
+|**Extended Lingering Energetic Potion** | 0:37†† | I |
+|**Enhanced Lingering Energetic Potion** | 0:09††† | II |
 
+† Minecraft displays 18 seconds, but the actual duration is 18.75 seconds.
+
+†† Minecraft displays 37 seconds, but the actual duration is 37.5 seconds.
+
+††† Minecraft displays 9 seconds, but the actual duration is 9.375 seconds.
 ### History
 |Version|Notes|
 |:-----:|:----|
