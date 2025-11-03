@@ -25,7 +25,7 @@ Eating the Hearty Shank restores 4 (![](https://github.com/yeelp/Scaling-Feast/b
 #### Brewing
 |Name|Ingredients|Recipe|Potency|Duration|
 |:--:|:----------|:----:|:-----:|:-------|
-|[Metabolic](https://github.com/yeelp/Scaling-Feast/wiki/Metabolism) Potion|**Hearty Shank** + [Thick Potion](https://minecraft.wiki/w/Thick_Potion)|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/Brewing_metabolism.png)|I|2:00|
+|[Metabolic Potion](https://github.com/yeelp/Scaling-Feast/wiki/Metabolic-Potion)|**Hearty Shank** + [Thick Potion](https://minecraft.wiki/w/Thick_Potion)|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/Brewing_metabolism.png)|I|2:00|
 
 ### Details
 The Hearty Shank has an item id of `scalingfeast:heartyshank`.
