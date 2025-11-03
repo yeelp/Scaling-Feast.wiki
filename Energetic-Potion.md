@@ -2,7 +2,7 @@ Energetic Potion is a potion that provides [Iron Stomach](https://github.com/yee
 
 ### Obtaining
 #### Brewing
-Energetic Potions can only be brewed by inverting a [Potion of Fatiguing](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Fatiguing).
+Energetic Potions can only be brewed by inverting a [Potion of Fatiguing](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Fatiguing) with a [Fermented Spider Eye](https://minecraft.wiki/w/Fermented_Spider_Eye).
 
 For the table below, Extended Duration corresponds to the duration of the potion when [Redstone](https://minecraft.wiki/w/Redstone_Dust) is added (N/A means the potion can't be extended). Enhanced Potency and Enhanced Duration corresponds to the potency and duration of the potion when [Glowstone](https://minecraft.wiki/w/Glowstone) is added.
 
