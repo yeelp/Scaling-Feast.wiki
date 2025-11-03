@@ -31,7 +31,7 @@ Lingering Metabolic Potions can be crafting into [Metabolic Arrows](https://mine
 |**Extended Lingering Metabolic Potion** | 0:30 | I |
 |**Enhanced Lingering Metabolic Potion** | 0:07† | II |
 
-†Minecraft displays 7 seconds, but the actual duration is 7.5 seconds.
+† Minecraft displays 7 seconds, but the actual duration is 7.5 seconds.
 
 ### History
 |Version|Notes|
