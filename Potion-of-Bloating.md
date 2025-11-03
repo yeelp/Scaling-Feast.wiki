@@ -24,8 +24,9 @@ Lingering Potions of Bloating can be crafting into [Arrows of Bloating](https://
 |:--------------:|:-------------------:|:------------------:|
 |**Lingering Potion of Bloating**| 0:15 | I |
 |**Extended Lingering Potion of Bloating** | 0:30 | I |
-|**Enhanced Lingering Potion of Bloating** | 0:07 | II |
+|**Enhanced Lingering Potion of Bloating** | 0:07† | II |
 
+† Minecraft displays 7 seconds, but the actual duration is 7.5 seconds.
 ### History
 |Version|Notes|
 |:-----:|:----|
