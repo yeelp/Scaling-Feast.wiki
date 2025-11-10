@@ -33,3 +33,6 @@ n | +(20n)% | `200/(5+n) - 40` Blocks (result will be negative)
 
 &dagger; Minecraft displays 7 seconds, but the actual duration is 7.5 seconds.
 
+## History
+|Version|Notes|
+|1.5.0|Added|
