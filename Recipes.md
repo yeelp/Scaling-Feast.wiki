@@ -36,7 +36,7 @@ All of Scaling Feast's regular brewing recipes require a [Thick Potion](https://
 |:--:|:----------|:----:|:-----:|:------:|:---------------:|:--------------:|:---------------:|
 |[Metabolic Potion](https://github.com/yeelp/Scaling-Feast/wiki/Metabolic-Potion) | [Hearty Shank](https://github.com/yeelp/Scaling-Feast/wiki/Hearty-Shank) + [Thick Potion](https://minecraft.wiki/w/Thick_Potion) | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/Brewing_metabolism.png) | I | 2:00 | 4:00 | II | 1:00 |
 |[Potion of Deficiency](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Deficiency)|[Exhausting Potato](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Potato) + [Thick Potion](https://minecraft.wiki/w/Thick_Potion)|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/Brewing_deficiency.png)| IV | N/A | N/A | VIII | N/A |
-|[Potion of Hunger Loss](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Hunger-Loss) |[Exhaustion Nugget](https://github.com/yeelp/Scaling-Feast/wiki/Exhaustion-Nugget) + [Thick Potion](https://minecraft.wiki/w/Thick_Potion)|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/Brewing_hunger_minus.png)| IV | 2:00 | 4:00 | VIII | 1:00 |
+|[Potion of Hunger Loss](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Hunger-Loss) |[Exhausting Nugget](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Nugget) + [Thick Potion](https://minecraft.wiki/w/Thick_Potion)|![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/Brewing_hunger_minus.png)| IV | 2:00 | 4:00 | VIII | 1:00 |
 
 
 ### Inversions
