@@ -3,10 +3,10 @@ The **Famine** enchantment is an enchantment that is applicable to swords. Upon 
 
 Enchantment Level|Food Stats Deduction (Player Victims Only)|Weakness Level (Non-Player Victims Only)
 -----------------|---------------------|--------------
-1                |1.25                    |1
-2                |2.5                    |1
-3                |3.75                    |2
-4                |5                    |2
-5                |6.25                    |2
+1                |1.25 (~![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerhalf.png))                   |1
+2                |2.5  (~![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerempty.png))                  |1
+3                |3.75 (~![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerempty.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerhalf.png))                   |2
+4                |5 (![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerempty.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerempty.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerhalf.png))                   |2
+5                |6.25 (~![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerempty.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerempty.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerempty.png))                   |2
 
-This food stats deduction **only** occurs when the player attacks with a fully charged swing, giving the sweep attack on vanilla swords. In addition, the above food stats deduction results in a player losing 10 hunger/saturation per hit with Famine V. Food stats deduction is done by adding exhaustion to the struck player. Thus, the [Fasting](https://github.com/yeelp/Scaling-Feast/wiki/Fasting) enchantment and the [Iron Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Stomach) potion effect can reduce the effect of this enchantment. Conversely, the Soft Stomach effect can increase the amount of hunger lost from this enchantment. If a sword is cheated to have a higher level Famine enchantment than the expected maximum, the food stats deduction scales by level, but the Weakness level is capped at 2.
+This food stats deduction **only** occurs when the player attacks with a fully charged swing, giving the sweep attack on vanilla swords. Food stats deduction is done by adding exhaustion to the struck player. Thus, the [Fasting](https://github.com/yeelp/Scaling-Feast/wiki/Fasting) enchantment and the [Iron Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Stomach) potion effect can reduce the effect of this enchantment. Conversely, the [Soft Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Soft-Stomach) effect can increase the amount of hunger lost from this enchantment. If a sword is cheated to have a higher level Famine enchantment than the expected maximum, the food stats deduction scales by level, but the Weakness level is capped at 2.
