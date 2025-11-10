@@ -82,3 +82,7 @@
 [Max Hunger](https://github.com/yeelp/Scaling-Feast/wiki/Max-Hunger)
 
 [Food Efficiency](https://github.com/yeelp/Scaling-Feast/wiki/Food-Efficiency)
+
+#### Reference
+
+[Recipes](https://github.com/yeelp/Scaling-Feast/wiki/Recipes)
