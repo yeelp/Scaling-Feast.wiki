@@ -15,7 +15,7 @@ Level | Ticks Per ![](https://github.com/yeelp/Scaling-Feast/blob/master/images/
 ## Causes
 
 Cause | Potency | Length | Notes
-------|---------|-----------------|-----------
+------|:-------:|:---------------:|-----------
 [![](https://github.com/yeelp/Scaling-Feast/blob/master/images/ironapple.png)Iron Apple](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Apple) | II | 0:20 | 16 (![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerfull.png)![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerfull.png)) is restored.
 [![](https://github.com/yeelp/Scaling-Feast/blob/master/images/ironapple.png)Enchanted Iron Apple](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Apple) | IV | 0:20 | 68 (34 x ![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerfull.png)) is restored.
 [![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/potion_metabolism.png)Metabolic Potion](https://github.com/yeelp/Scaling-Feast/wiki/Metabolic-Potion) | I | 2:00 | 48 (24 x ![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerfull.png)) is restored.
