@@ -1,6 +1,6 @@
 # Curse of Sensitivity
 
-The **Curse of Sensitivity** is a curse enchantment applicable to chestplates. When applied and worn by a player, that player is punished for overeating. by giving the player a Soft Stomach effect corresponding to the amount they overate. The Soft Stomach effect as always applied for twenty seconds (0:20).
+The **Curse of Sensitivity** is a curse enchantment applicable to chestplates. When applied and worn by a player, that player is punished for overeating. by giving the player a [Soft Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Soft-Stomach) effect corresponding to the amount they overate. The Soft Stomach effect as always applied for twenty seconds (0:20).
 
 Curse of Sensitivity, [Curse of Laziness](https://github.com/yeelp/Scaling-Feast/wiki/Curse-of-Laziness) and [Curse of Deprivation](https://github.com/yeelp/Scaling-Feast/wiki/Curse-of-Deprivation) are *not* mutually exclusive
 
