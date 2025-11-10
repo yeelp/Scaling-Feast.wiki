@@ -31,6 +31,6 @@ n | +(20n)% | `200/(5+n) - 40` Blocks (result will be negative)
 |[Arrow of Fatiguing](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Fatiguing#crafting) (Extended) | I | 0:30
 |[Arrow of Fatiguing](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Fatiguing#crafting) II | II | 0:07&dagger;
 
-%dagger; Minecraft displays 7 seconds, but the actual duration is 7.5 seconds.
+&dagger; Minecraft displays 7 seconds, but the actual duration is 7.5 seconds.
 The only cause of the Soft Stomach effect is the [Curse of Sensitivity](https://github.com/yeelp/Scaling-Feast/wiki/Curse-of-Sensitivity). When the curse activates, it applies a 20 second (0:20) Soft Stomach effect. The intensity of this effect depends on the conditions that triggered the Curse of Sensitivity. See that page for more info.
 
