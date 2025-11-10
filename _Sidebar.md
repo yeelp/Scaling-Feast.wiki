@@ -86,3 +86,5 @@
 #### Reference
 
 [Recipes](https://github.com/yeelp/Scaling-Feast/wiki/Recipes)
+
+[Loot Tables](https://github.com/yeelp/Scaling-Feast/wiki/Loot-Tables)
