@@ -13,7 +13,7 @@ Mineshafts can only contain [Iron Apples](https://github.com/yeelp/Scaling-Feast
 |Nothing|—|87.5%|—|
 
 #### [Desert Pyramid](https://minecraft.wiki/w/Desert_Pyramid)
-Desert Pyramids are the only loot source of [Exhausting Ingots](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Ingot). It also has a very similar loot pool compared to [Jungle Temples](#Jungle-Temples). Since there are 4 chests in the pyramid, this offers substantially better loot compared to Jungle Temples, despite their similar loot pool. They, alongside Jungle Temples, are the best loot source of [Iron Apples](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Apple).
+Desert Pyramids are the only loot source of [Exhausting Ingots](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Ingot). It also has a very similar loot pool compared to [Jungle Temples](#Jungle-Temple). Since there are 4 chests in the pyramid, this offers substantially better loot compared to Jungle Temples, despite their similar loot pool. They, alongside Jungle Temples, are the best loot source of [Iron Apples](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Apple).
 | Loot | Quantity | Chance | Average Yield |
 |:-----|:--------:|:------:|:-------------:|
 |[![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/src/main/resources/assets/scalingfeast/textures/items/exhausting_ingot.png)Exhausting Ingot](https://github.com/yeelp/Scaling-Feast/wiki/Exhausting-Ingot)|1-3|20%|0.4|
