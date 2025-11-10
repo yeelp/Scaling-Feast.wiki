@@ -11,8 +11,8 @@ Exhausting Apples are obtained from crafting, but can also be found in a couple 
 #### Generated Loot
 |Loot|Structure|Container|Quantity|Chance|Average Yield|
 |:---|:-------:|:-------:|:------:|:----:|:-----:|
-|**Exhausting Apple**|[End City](https://minecraft.wiki/w/End_City)|Chest|1-2|16.67%|0.25|
-|**Exhausting Apple**|[Nether Fortress](https://minecraft.wiki/w/Nether_Fortress)|Chest|1|14.29%|0.1429|
+|**Exhausting Apple**|[End City](https://minecraft.wiki/w/End_City)|Chest|1-2|~16.67%|0.25|
+|**Exhausting Apple**|[Nether Fortress](https://minecraft.wiki/w/Nether_Fortress)|Chest|1|~14.29%|~0.1429|
 
 ### Usage
 #### Food
