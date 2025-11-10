@@ -15,14 +15,14 @@ The Enchanted Iron Apple is currently only obtainable through loot chests.
 |**Iron Apple**|[Mineshaft](https://minecraft.wiki/w/Mineshaft)|Chest|1|12.5%|0.125
 |**Iron Apple**|[Desert Pyramid](https://minecraft.wiki/w/Desert_Pyramid)|Chest|1-2|15%|0.225
 |**Iron Apple**|[Jungle Temple](https://minecraft.wiki/w/Jungle_Pyramid)|Chest|1-2|15%|0.225
-|**Iron Apple**|[Nether Fortress](https://minecraft.wiki/w/Nether_Fortress)|Chest|1|14.29%|0.1429
+|**Iron Apple**|[Nether Fortress](https://minecraft.wiki/w/Nether_Fortress)|Chest|1|~14.29%|~0.1429
 |**Iron Apple**|[Simple Dungeon](https://minecraft.wiki/w/Monster_Room)|Chest|1-2|12.5%|0.1875
-|**Iron Apple**|[Woodland Mansion](https://minecraft.wiki/w/Woodland_Mansion)|Chest|2-3|6.67%|0.1667
+|**Iron Apple**|[Woodland Mansion](https://minecraft.wiki/w/Woodland_Mansion)|Chest|2-3|~6.67%|~0.1667
 |**Enchanted Iron Apple**|[Desert Pyramid](https://minecraft.wiki/w/Desert_Pyramid)|Chest|1|5%|0.05
-|**Enchanted Iron Apple**|[End City](https://minecraft.wiki/w/End_City)|Chest|1|8.33%|0.0833
+|**Enchanted Iron Apple**|[End City](https://minecraft.wiki/w/End_City)|Chest|1|~8.33%|~0.0833
 |**Enchanted Iron Apple**|[Jungle Temple](https://minecraft.wiki/w/Jungle_Pyramid)|Chest|1|5%|0.05
-|**Enchanted Iron Apple**|[Simple Dungeon](https://minecraft.wiki/w/Monster_Room)|Chest|1|4.17%|0.0417
-|**Enchanted Iron Apple**|[Woodland Mansion](https://minecraft.wiki/w/Woodland_Mansion)|Chest|1|13.33%|0.1333
+|**Enchanted Iron Apple**|[Simple Dungeon](https://minecraft.wiki/w/Monster_Room)|Chest|1|~4.17%|~0.0417
+|**Enchanted Iron Apple**|[Woodland Mansion](https://minecraft.wiki/w/Woodland_Mansion)|Chest|1|~13.33%|~0.1333
 
 ### Usage
 #### Food
