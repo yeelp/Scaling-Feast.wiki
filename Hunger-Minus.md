@@ -1,7 +1,7 @@
 **Hunger Minus** is a potion effect added by Scaling Feast. It decreases a player's maximum hunger for the duration.
 
 ## Effect
-A player's maximum hunger will decrease by 1 half shank per level of Hunger Minus. A player's maximum hunger will not be decreased below 1 (![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerhalf.png)). If a player's current max hunger now exceeds the new lowered max imposed by this effect, they lose any excess hunger. Hunger lost in this way is not restored when Hunger Minus expires.
+A player's maximum hunger will decrease by 1 (![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerhalf.png)) per level of Hunger Minus. A player's maximum hunger will not be decreased below 1 (![](https://github.com/yeelp/Scaling-Feast/raw/master/images/hungerhalf.png)). If a player's current max hunger now exceeds the new lowered max imposed by this effect, they lose any excess hunger. Hunger lost in this way is not restored when Hunger Minus expires.
 
 | Level | Decrease in Max Hunger |
 |:------|:-----------------------|
