@@ -32,7 +32,7 @@ Potion of Fatiguing is a base for brewing [Energetic Potion](https://github.com/
 |[Energetic Potion](https://github.com/yeelp/Scaling-Feast/wiki/Energetic-Potion)|[Fermented Spider Eye](https://minecraft.wiki/w/Fermented_Spider_Eye) + **Potion of Fatiguing** |![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/Brewing_iron_stomach_inversion.png)| I | 2:30 | 5:00 | II | 1:25 |
 
 #### Crafting
-Lingering Potions of Fatiguing can be crafting into [Arrows of Fatiguing](https://minecraft.wiki/w/Tipped_Arrow). Like regular tipped arrows, the duration is 1/8th of the original.
+Lingering Potions of Fatiguing can be crafted into [Arrows of Fatiguing](https://minecraft.wiki/w/Tipped_Arrow). Like regular tipped arrows, the duration is 1/8th of the original.
 
 |Base Potion Used|Tipped Arrow Duration|Tipped Arrow Potency|
 |:--------------:|:-------------------:|:------------------:|
