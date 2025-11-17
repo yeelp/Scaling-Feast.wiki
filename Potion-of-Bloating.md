@@ -18,7 +18,7 @@ Potion of Bloating can not be obtained normally.
 |Enhanced Lingering Potion| 0:15 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloated.png)[Bloated](https://github.com/yeelp/Scaling-Feast/wiki/Bloated) II | Same as potion counterpart.|
 
 #### Crafting
-Lingering Potions of Bloating can be crafting into [Arrows of Bloating](https://minecraft.wiki/w/Tipped_Arrow). Like regular tipped arrows, the duration is 1/8th of the original.
+Lingering Potions of Bloating can be crafted into [Arrows of Bloating](https://minecraft.wiki/w/Tipped_Arrow). Like regular tipped arrows, the duration is 1/8th of the original.
 
 |Base Potion Used|Tipped Arrow Duration|Tipped Arrow Potency|
 |:--------------:|:-------------------:|:------------------:|
