@@ -23,7 +23,7 @@ For the table below, Extended Duration corresponds to the duration of the potion
 |Enhanced Lingering Potion| 0:15 | ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/metabolism.png)[Metabolism](https://github.com/yeelp/Scaling-Feast/wiki/Metabolism) II | Hunger restored depends on how long the player is in the cloud.|
 
 #### Crafting
-Lingering Metabolic Potions can be crafting into [Metabolic Arrows](https://minecraft.wiki/w/Tipped_Arrow). Like regular tipped arrows, the duration is 1/8th of the original.
+Lingering Metabolic Potions can be crafted into [Metabolic Arrows](https://minecraft.wiki/w/Tipped_Arrow). Like regular tipped arrows, the duration is 1/8th of the original.
 
 |Base Potion Used|Tipped Arrow Duration|Tipped Arrow Potency|
 |:--------------:|:-------------------:|:------------------:|
