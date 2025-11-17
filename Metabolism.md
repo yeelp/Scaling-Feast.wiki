@@ -33,6 +33,9 @@ Cause | Potency | Length | Notes
 
 &dagger;Minecraft displays seven seconds, but the true duration is 7.5 seconds.
 
+## Details
+Metabolism has an effect id of `scalingfeast:metabolism`.
+
 ## History
 | Version | Notes |
 |:-------:|:------|
