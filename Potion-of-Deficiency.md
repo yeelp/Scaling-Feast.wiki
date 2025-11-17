@@ -25,7 +25,7 @@ For the table below, Extended Duration corresponds to the duration of the potion
 #### Brewing
 If Scaling Feast finds [Saturation](https://minecraft.wiki/w/Saturation_(effect)) potions registered, it will add brewing recipes to turn Potions of Deficiency into Saturation potions using a [Fermented Spider Eye](https://minecraft.wiki/w/Fermented_Spider_Eye).
 #### Crafting
-Lingering Potions of Deficiency can be crafting into [Arrows of Deficiency](https://minecraft.wiki/w/Tipped_Arrow).
+Lingering Potions of Deficiency can be crafted into [Arrows of Deficiency](https://minecraft.wiki/w/Tipped_Arrow).
 
 |Base Potion Used|Tipped Arrow Duration|Tipped Arrow Potency|
 |:--------------:|:-------------------:|:------------------:|
