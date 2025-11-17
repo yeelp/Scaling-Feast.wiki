@@ -1,4 +1,3 @@
-# Bloated
 **Bloated** is a potion effect added by Scaling Feast. It acts as the hunger analogue to vanilla's Absorption; adding temporary hunger shanks that appear above the player's hunger in the HUD.
 
 ## Effect
@@ -14,11 +13,41 @@ Like vanilla's Absorption, a player's Bloated hunger does not regenerate on its 
 
 When this effect expires, any Bloated hunger provided by this effect is revoked.
 
+|Level|Bloated Hunger Gained|
+|:----|:--------------------|
+|1    |4 (![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png))
+|2    |8 (![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png))
+|3    |12 (![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png))
+|4    |16 (![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png))
+|5    |20 (10 x ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png))
+|...  |...|
+|n    |4n (2n x ![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png))
+
 ## Causes
-Cause | Potency | Length (Minutes:Seconds)
-------|---------|-------------------------
-![](https://github.com/yeelp/Scaling-Feast/blob/master/images/ironapple.png) [Iron Apple](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Apple) | I | 2:00
-![](https://github.com/yeelp/Scaling-Feast/blob/master/images/ironapple.png) [Enchanted Iron Apple](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Apple) | IV | 2:00
+Cause | Potency | Length |Notes|
+------|---------|--------|-----|
+|[Bloated Overflow](https://github.com/yeelp/Scaling-Feast/wiki/Bloated-Overflow)| Varies | Varies | The potency is the highest potency that would grant an amount of Bloated hunger that is no more than the amount of hunger gained in excess when eating. The duration is [configurable]().
+![](https://github.com/yeelp/Scaling-Feast/blob/master/images/ironapple.png) [Iron Apple](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Apple) | I | 2:00 | Provides 4 (![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)) Bloated hunger.
+![](https://github.com/yeelp/Scaling-Feast/blob/master/images/ironapple.png) [Enchanted Iron Apple](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Apple) | IV | 2:00 | Provides 16 (![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)) Bloated hunger.
+|[![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/potion_bloated.png)Potion of Bloating](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Bloating) | I | 2:00 | Provides 4 (![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)) Bloated hunger.
+|[![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/potion_bloated.png)Potion of Bloating](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Bloating) (Extended) | I | 4:00 | Provides 4 (![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)) Bloated hunger.
+|[![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/potion_bloated.png)Potion of Bloating](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Bloating) II | II | 1:00 | Provides 8 (![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)) Bloated hunger.
+|[Splash Potion of Bloating](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Bloating) | I | 2:00 | Provides 4 (![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)) Bloated hunger.
+|[Splash Potion of Bloating](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Bloating) (Extended) | I | 4:00 | Provides 4 (![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)) Bloated hunger.
+|[Splash Potion of Bloating](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Bloating) II | II | 1:00 | Provides 8 (![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)) Bloated hunger.
+|[Lingering Potion of Bloating](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Bloating) | I | 1:00 | Provides 4 (![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)) Bloated hunger.
+|[Lingering Potion of Bloating](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Bloating) (Extended) | I | 2:00 | Provides 4 (![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)) Bloated hunger.
+|[Lingering Potion of Bloating](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Bloating) II | II | 0:30 | Provides 8 (![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)) Bloated hunger.
+|[Arrow of Bloating](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Bloating#crafting) | I | 0:15 | Provides 4 (![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)) Bloated hunger.
+|[Arrow of Bloating](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Bloating#crafting) (Extended) | I | 0:30 | Provides 4 (![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)) Bloated hunger.
+|[Arrow of Bloating](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Bloating#crafting) II | II | 0:07&dagger; | Provides 8 (![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/master/images/bloatedfull.png)) Bloated hunger.
+
+&dagger; Minecraft displays 7 seconds, but the actual duration is 7.5 seconds.
 
 ## Known Bugs
-Much like vanilla's Absorption, exiting a world and rejoining causes a player's Bloated hunger provided by this effect to be restored.
+Much like vanilla's Absorption, exiting a world and rejoining causes a player's Bloated hunger provided by this effect to be restored. This is to mimic the way Absorption behaves.
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.5.0|Added|
