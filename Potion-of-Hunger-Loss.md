@@ -31,7 +31,7 @@ Potion of Hunger Loss is a base for brewing [Potion of Hunger Boost](https://git
 |[Potion of Hunger Boost](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Hunger-Boost)|[Fermented Spider Eye](https://minecraft.wiki/w/Fermented_Spider_Eye) + **Potion of Hunger Loss** |![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/Brewing_hunger_plus_inversion.png)| IV | 3:00 | 6:00 | VIII | 1:30 |
 
 #### Crafting
-Lingering Potions of Hunger Loss can be crafting into [Arrows of Hunger Loss](https://minecraft.wiki/w/Tipped_Arrow). Like regular tipped arrows, the duration is 1/8th of the original.
+Lingering Potions of Hunger Loss can be crafted into [Arrows of Hunger Loss](https://minecraft.wiki/w/Tipped_Arrow). Like regular tipped arrows, the duration is 1/8th of the original.
 
 |Base Potion Used|Tipped Arrow Duration|Tipped Arrow Potency|
 |:--------------:|:-------------------:|:------------------:|
