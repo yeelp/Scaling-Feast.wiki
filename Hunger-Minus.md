@@ -31,6 +31,9 @@ A player's maximum hunger will decrease by 1 (![](https://github.com/yeelp/Scali
 
 &dagger; Minecraft says 7 seconds, but the actual time is 7.5 seconds.
 
+## Details
+Hunger Minus has an effect is of `scalingfeast:hungerminus`.
+
 ## History
 |Version|Notes|
 |:-----:|:----|
