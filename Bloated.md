@@ -44,6 +44,9 @@ Cause | Potency | Length |Notes|
 
 &dagger; Minecraft displays 7 seconds, but the actual duration is 7.5 seconds.
 
+## Details
+Bloated has an effect id of `scalingfeast:bloated`.
+
 ## Known Bugs
 Much like vanilla's Absorption, exiting a world and rejoining causes a player's Bloated hunger provided by this effect to be restored. This is to mimic the way Absorption behaves.
 
