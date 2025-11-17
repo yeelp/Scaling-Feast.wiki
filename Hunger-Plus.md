@@ -32,3 +32,8 @@ A player's maximum hunger will increase by 1 half shank per level of Hunger Plus
 &dagger; Minecraft says 22 seconds, but the actual time is 22.5 seconds.
 
 &dagger;&dagger; Minecraft says 11 seconds, but the actual time is 11.75 seconds. 
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.5.0|Added|
