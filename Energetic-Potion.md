@@ -35,7 +35,7 @@ Energetic Potion is a base for brewing [Potion of Fatiguing](https://github.com/
 |[Potion of Fatiguing](https://github.com/yeelp/Scaling-Feast/wiki/Potion-of-Fatiguing)|[Fermented Spider Eye](https://minecraft.wiki/w/Fermented_Spider_Eye) + **Energetic Potion** |![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/Brewing_soft_stomach_inversion.png)| I | 2:00 | 4:00 | II | 1:00 |
 
 #### Crafting
-Lingering Energetic Potions can be crafting into [Energetic Arrows](https://minecraft.wiki/w/Tipped_Arrow). Like regular tipped arrows, the duration is 1/8th of the original.
+Lingering Energetic Potions can be crafted into [Energetic Arrows](https://minecraft.wiki/w/Tipped_Arrow). Like regular tipped arrows, the duration is 1/8th of the original.
 
 |Base Potion Used|Tipped Arrow Duration|Tipped Arrow Potency|
 |:--------------:|:-------------------:|:------------------:|
