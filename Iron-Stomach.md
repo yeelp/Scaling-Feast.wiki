@@ -39,6 +39,9 @@ Since levels 5 and above reduce the rate at which exhaustion increases by 100%, 
 
 &dagger;&dagger;&dagger; Minecraft displays 9 seconds, but the actual duration is 9.375 seconds.
 
+## Details
+Iron Skin has an effect id of `scalingfeast:ironskin`.
+
 ## History
 |Version|Notes|
 |:-----:|:----|
