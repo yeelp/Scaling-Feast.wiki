@@ -2,6 +2,7 @@
 ### [Config](https://github.com/yeelp/Scaling-Feast/wiki/Config)
 
 ### [Features](https://github.com/yeelp/Scaling-Feast/wiki/Features)
+[Bloated Overflow](https://github.com/yeelp/Scaling-Feast/wiki/Bloated-Overflow)
 
 #### [HUD](https://github.com/yeelp/Scaling-Feast/wiki/HUD)
 
