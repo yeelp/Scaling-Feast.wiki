@@ -1,7 +1,7 @@
 ### [Home](https://github.com/yeelp/Scaling-Feast/wiki)
 ### [Config](https://github.com/yeelp/Scaling-Feast/wiki/Config)
 
-### Features
+### [Features](https://github.com/yeelp/Scaling-Feast/wiki/Features)
 
 #### [HUD](https://github.com/yeelp/Scaling-Feast/wiki/HUD)
 
