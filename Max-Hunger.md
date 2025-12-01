@@ -4,5 +4,6 @@ Its internal name is ```scalingfeast.maxHungerMod```
 
 ### History
 |Version|Notes|
+|:-----:|:----|
 |1.5.0  |Added|
 |1.8.0 Prerelease|Max Hunger is now used exclusively to determine the player's max hunger. Before that, Scaling Feast used a Forge Capability to track max hunger and combined that result with any changes to the max hunger attribute.|
