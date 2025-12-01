@@ -3,3 +3,8 @@ Food Efficiency is an attribute added by Scaling Feast. Its use is to allow Mine
 Increasing this attribute causes a player's exhaustion to increase more slowly and vice versa, decreasing this attribute causes a player's exhaustion to increase more quickly.
 
 Its internal name is ```scalingfeast.foodEfficiency```
+
+### History
+|Version|Notes|
+|:-----:|:----|
+|1.5.0  |Added|
