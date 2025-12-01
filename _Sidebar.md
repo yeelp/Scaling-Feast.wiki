@@ -3,6 +3,7 @@
 
 ### [Features](https://github.com/yeelp/Scaling-Feast/wiki/Features)
 [Bloated Overflow](https://github.com/yeelp/Scaling-Feast/wiki/Bloated-Overflow)
+
 [Death Mechanics](https://github.com/yeelp/Scaling-Feast/wiki/Death-Mechanics)
 
 #### [HUD](https://github.com/yeelp/Scaling-Feast/wiki/HUD)
