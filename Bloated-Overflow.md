@@ -12,3 +12,8 @@ In addition, the feature does take into account any factors that would increase/
 Extra saturation restored from a food item is still lost; only extra hunger restored is converted into Bloated hunger, and it is not done so perfectly (only in increments of 4).
 
 Eating a [Hearty Shank](https://github.com/yeelp/Scaling-Feast/wiki/Hearty-Shank) first increases max hunger before restoring hunger. So, if the Hearty Shank restores 4 hunger, increases max hunger by 2 and is eaten at full hunger, the player will not receive a Bloated status effect as the player's max hunger is increased by 2, then the 4 hunger from the Hearty Shank is added, causing the player to only overeat by 2 hunger, not 4.
+
+### History
+|Version|Notes|
+|:-----:|:----|
+|1.6.0  |Added|
