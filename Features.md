@@ -4,7 +4,7 @@ Scaling Feast introduces a handful of features and gameplay mechanics changes th
 
 - [Bloated Overflow](https://github.com/yeelp/Scaling-Feast/wiki/Bloated-Overflow): A system that gives the player the [![](https://github.com/yeelp/Scaling-Feast/raw/master/images/bloated.png)Bloated](https://github.com/yeelp/Scaling-Feast/wiki/Bloated) status effect when they overeat.
 
-- [Death Penalties](https://github.com/yeelp/Scaling-Feast/wiki/Death-Penalties): A system that penalizes the player on death by reducing their max hunger. It also has options for selecting the amount of hunger the player respawns with.
+- [Death Mechanics](https://github.com/yeelp/Scaling-Feast/wiki/Death-Mechanics): A system of smaller features that apply to the player on death.
 
 - [Exhaustion Scaling](https://github.com/yeelp/Scaling-Feast/wiki/Exhaustion-Scaling): A system that causes a player to gain more exhaustion when breaking a block depending on how much time it took to break the block.
 
@@ -12,6 +12,6 @@ Scaling Feast introduces a handful of features and gameplay mechanics changes th
 
 - [Hunger Damage](https://github.com/yeelp/Scaling-Feast/wiki/Hunger-Damage): Allows mobs to decrease a player's hunger when they hit the player based on the amount of damage dealt.
 
-- [Starvation Penalties](https://github.com/yeelp/Scaling-Feast/wiki/Starvation-Penalties): Penalizes a player for starving too many times; can lower a player's maximum hunger and also increase the amount of starvation damage taken when the player takes starvation damage multiple times in a row without restoring hunger.
+- [Starvation Mechanics](https://github.com/yeelp/Scaling-Feast/wiki/Starvation-Mechanics): A system of smaller features that interact with the player when they starve.
 
 - [XP Bonuses](https://github.com/yeelp/Scaling-Feast/wiki/XP-Bonuses): Gives the player extra max hunger depending on the amount of XP they have.
