@@ -15,3 +15,12 @@ When the player dies, Scaling Feast determines the hunger and saturation the pla
 
 #### Hunger Penalties
 Scaling Feast can also apply a hunger penalty to to hunger a player starts with. This is a straight deduction and not affected by things like the [Fasting](https://github.com/yeelp/Scaling-Feast/wiki/Fasting) enchantment or [Iron Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Stomach). This is best used if the Respawning Stats above are set to preserve hunger and saturation on death, but will still apply regardless.
+
+### History
+|Version|Notes|
+|:-----:|:----|
+|Alpha 1.0.0|Config options exist for players losing a percentage of extended hunger provided by Scaling Feast a toggle to keep saturation and an configurable upper bound of extra hunger a player can respawn with|
+|Beta 1.0.0|Previous config options are removed, and replaced with a single option to remove the bonuses to the player's max hunger on death|
+|1.1.0|Previous config option removed again and replaced with a configurable amount of max hunger to lose (Death Penalty) and a configurable amount of hunger to lose (Hunger Penalty). The configurable amount of hunger to lose would not decrease the player's hunger below the vanilla starting amount|
+|1.6.0|New option for a Hunger Penalty loss lower bound is added, still won't decrease hunger below 20|
+|1.8.0|Respawning Stats options are added, Hunger Penalties can now lower hunger below 20|
