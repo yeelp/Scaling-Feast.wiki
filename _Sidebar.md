@@ -6,6 +6,8 @@
 
 [Death Mechanics](https://github.com/yeelp/Scaling-Feast/wiki/Death-Mechanics)
 
+[Exhaustion Scaling](https://github.com/yeelp/Scaling-Feast/wiki/Exhaustion-Scaling)
+
 #### [HUD](https://github.com/yeelp/Scaling-Feast/wiki/HUD)
 
 #### [Commands](https://github.com/yeelp/Scaling-Feast/wiki/Commands)
