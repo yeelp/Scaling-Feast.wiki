@@ -12,6 +12,8 @@
 
 [Hunger Damage](https://github.com/yeelp/Scaling-Feast/wiki/Hunger-Damage)
 
+[Starvation Mechanics](https://github.com/yeelp/Scaling-Feast/wiki/Starvation-Mechanics)
+
 #### [HUD](https://github.com/yeelp/Scaling-Feast/wiki/HUD)
 
 #### [Commands](https://github.com/yeelp/Scaling-Feast/wiki/Commands)
