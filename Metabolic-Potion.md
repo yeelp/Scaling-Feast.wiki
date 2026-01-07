@@ -36,4 +36,4 @@ Lingering Metabolic Potions can be crafted into [Metabolic Arrows](https://minec
 ### History
 |Version|Notes|
 |:-----:|:----|
-|1.5.0  |Added|
+|1.0.0  |Added|
