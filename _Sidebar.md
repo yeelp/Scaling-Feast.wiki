@@ -8,6 +8,8 @@
 
 [Exhaustion Scaling](https://github.com/yeelp/Scaling-Feast/wiki/Exhaustion-Scaling)
 
+[Health Regen](https://github.com/yeelp/Scaling-Feast/wiki/Health-Regen)
+
 #### [HUD](https://github.com/yeelp/Scaling-Feast/wiki/HUD)
 
 #### [Commands](https://github.com/yeelp/Scaling-Feast/wiki/Commands)
