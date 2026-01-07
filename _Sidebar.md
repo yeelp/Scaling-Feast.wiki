@@ -10,6 +10,8 @@
 
 [Health Regen](https://github.com/yeelp/Scaling-Feast/wiki/Health-Regen)
 
+[Hunger Damage](https://github.com/yeelp/Scaling-Feast/wiki/Hunger-Damage)
+
 #### [HUD](https://github.com/yeelp/Scaling-Feast/wiki/HUD)
 
 #### [Commands](https://github.com/yeelp/Scaling-Feast/wiki/Commands)
