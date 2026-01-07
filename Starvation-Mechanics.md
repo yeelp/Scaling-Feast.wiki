@@ -28,6 +28,7 @@ When enabled, Scaling Feast will remember how much exhaustion a player receives 
 
 ### History
 |Version|Notes|
+|:------|:---:|
 |1.1.0  |The Starvation Tracker is added, allowing Starvation Penalties|
 |1.1.1  |Starvation Penalties can now no longer reduce a player's max hunger to 0|
 |1.2.0  |Starvation Penalties now have a configurable lower bound|
