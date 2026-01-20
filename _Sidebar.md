@@ -14,6 +14,8 @@
 
 [Starvation Mechanics](https://github.com/yeelp/Scaling-Feast/wiki/Starvation-Mechanics)
 
+[XP Bonuses](https://github.com/yeelp/Scaling-Feast/wiki/XP-Bonuses)
+
 #### [HUD](https://github.com/yeelp/Scaling-Feast/wiki/HUD)
 
 #### [Commands](https://github.com/yeelp/Scaling-Feast/wiki/Commands)
