@@ -13,4 +13,3 @@ Scaling Feast will place tooltips on food items that, when eaten, will decrease 
 |Version|Notes|
 |:-----:|:----|
 |1.2.0  |Added|
-|
