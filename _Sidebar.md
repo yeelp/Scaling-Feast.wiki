@@ -20,13 +20,13 @@
 
 #### [Commands](https://github.com/yeelp/Scaling-Feast/wiki/Commands)
 
-### Integration
+#### Integration
 
-#### [CraftTweaker](https://github.com/yeelp/Scaling-Feast/wiki/CraftTweaker)
+[CraftTweaker](https://github.com/yeelp/Scaling-Feast/wiki/CraftTweaker)
 
-#### [Tinker's Construct](https://github.com/yeelp/Scaling-Feast/wiki/Tinker's-Construct)
+[Tinker's Construct](https://github.com/yeelp/Scaling-Feast/wiki/Tinker's-Construct)
 
-#### [Modules](https://github.com/yeelp/Scaling-Feast/wiki/Modules)
+##### [Modules](https://github.com/yeelp/Scaling-Feast/wiki/Modules)
 ![](https://raw.githubusercontent.com/squeek502/SpiceOfLife/1.12/resources/assets/spiceoflife/textures/items/bookfoodjournal.png) [The Spice of Life Module](https://github.com/yeelp/Scaling-Feast/wiki/Spice-of-Life-Module)
 
 ![](https://raw.githubusercontent.com/Cazsius/Spice-of-Life-Carrot-Edition/1.14/src/main/resources/assets/solcarrot/textures/items/food_book.png) [Spice of Life: Carrot Edition Module](https://github.com/yeelp/Scaling-Feast/wiki/solcarrotmodule)
