@@ -20,6 +20,8 @@
 
 #### [Commands](https://github.com/yeelp/Scaling-Feast/wiki/Commands)
 
+### Integration
+
 #### [CraftTweaker](https://github.com/yeelp/Scaling-Feast/wiki/CraftTweaker)
 
 #### [Tinker's Construct](https://github.com/yeelp/Scaling-Feast/wiki/Tinker's-Construct)
