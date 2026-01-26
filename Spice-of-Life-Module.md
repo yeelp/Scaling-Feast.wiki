@@ -8,3 +8,9 @@ Unique food items can be counted in two ways. One is by actually checking differ
 The penalty can be configured as well (the amount of max hunger to lose per count of unique entries below the threshold).
 
 Scaling Feast will place tooltips on food items that, when eaten, will decrease that player's modifier value (effectively *lowering* a player's maximum hunger). Scaling Feast will also place tooltips on food items that, when eaten, will increase a player's modifier value (effectively *restoring* lost max hunger). This allows the player to see easily which food items will penalize them or undo a penalty.
+
+### History
+|Version|Notes|
+|:-----:|:----|
+|1.2.0  |Added|
+|
