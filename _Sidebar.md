@@ -22,6 +22,8 @@
 
 #### [CraftTweaker](https://github.com/yeelp/Scaling-Feast/wiki/CraftTweaker)
 
+#### [Tinker's Construct](https://github.com/yeelp/Scaling-Feast/wiki/Tinker's-Construct)
+
 #### [Modules](https://github.com/yeelp/Scaling-Feast/wiki/Modules)
 ![](https://raw.githubusercontent.com/squeek502/SpiceOfLife/1.12/resources/assets/spiceoflife/textures/items/bookfoodjournal.png) [The Spice of Life Module](https://github.com/yeelp/Scaling-Feast/wiki/Spice-of-Life-Module)
 
