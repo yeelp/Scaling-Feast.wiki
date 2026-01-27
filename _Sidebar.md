@@ -28,6 +28,8 @@
 
 [Construct's Armory](https://github.com/yeelp/Scaling-Feast/wiki/Construct's-Armory)
 
+#### [Compat](https://github.com/yeelp/Scaling-Feast/wiki/Compat)
+
 ##### [Modules](https://github.com/yeelp/Scaling-Feast/wiki/Modules)
 ![](https://raw.githubusercontent.com/squeek502/SpiceOfLife/1.12/resources/assets/spiceoflife/textures/items/bookfoodjournal.png) [The Spice of Life Module](https://github.com/yeelp/Scaling-Feast/wiki/Spice-of-Life-Module)
 
