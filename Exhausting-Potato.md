@@ -8,7 +8,7 @@ The **Exhausting Potato** is a craftable food item added by Scaling Feast. When 
 
 ### Usage
 #### Food
-When eaten, Exhausting Potatoes lower the player's hunger by 4 (![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerempty.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerempty.png)). The player's saturation will be reduced if it exceeds the player's hunger or Scaling Feast's [Saturation Cap]().
+When eaten, Exhausting Potatoes lower the player's hunger by 4 (![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerempty.png)![](https://github.com/yeelp/Scaling-Feast/blob/master/images/hungerempty.png)). The player's saturation will be reduced if it exceeds the player's hunger or Scaling Feast's [Saturation Cap](https://github.com/yeelp/Scaling-Feast/wiki/Config#saturation-cap-satcap).
 
 #### Brewing
 One of the useful upsides of Exhausting Potatoes is their ability to be brewed into [Awkward Potions](https://minecraft.wiki/w/Awkward_Potion). Since most of Scaling Feast's potions are brewed using a [Thick Potion](https://minecraft.wiki/w/Thick_Potion) as a base, there is no worry about a stack of Exhausting Potatoes brewing any freshly brewed Awkward Potions into anything else.
