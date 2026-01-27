@@ -1,7 +1,7 @@
 **Death Mechanics** are features in Scaling Feast that apply when a player dies.
 
 ### Mechanics
-When a player dies, Scaling Feast has a handful of features that impart some effect on the player. All of these "subfeatures" are [configurable]().
+When a player dies, Scaling Feast has a handful of features that impart some effect on the player. All of these "subfeatures" are [configurable](https://github.com/yeelp/Scaling-Feast/wiki/Config#death-penalty-death).
 
 They are applied in the following order.
 
