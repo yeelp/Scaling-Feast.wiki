@@ -1,7 +1,7 @@
 **The Spice of Life Module** in Scaling Feast allows Scaling Feast to alter max hunger based on the player's diversity.
 
 ### Mechanics
-A player's maximum hunger will be reduced by failing to diversify, but will be restored when a player diversifies. Scaling Feast checks a player's food history and counts the number of unique food items that appear. If the number of unique food items is less than the specified amount in the [config]() for this module, a player will find their max hunger reduced, until that unique food count increases to be at least as large as the threshold in the config.
+A player's maximum hunger will be reduced by failing to diversify, but will be restored when a player diversifies. Scaling Feast checks a player's food history and counts the number of unique food items that appear. If the number of unique food items is less than the specified amount in the [config](https://github.com/yeelp/Scaling-Feast/wiki/Config#spice-of-life-spiceoflife) for this module, a player will find their max hunger reduced, until that unique food count increases to be at least as large as the threshold in the config.
 
 Unique food items can be counted in two ways. One is by actually checking different food items entirely and ensuring they are different. The other is to check food groups instead.
 
