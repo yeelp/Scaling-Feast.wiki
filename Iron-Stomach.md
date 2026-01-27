@@ -19,7 +19,7 @@ Since levels 5 and above reduce the rate at which exhaustion increases by 100%, 
 |Cause|Potency|Length|Notes|
 |-----|:-----:|:----:|-----|
 [![](https://github.com/yeelp/Scaling-Feast/raw/master/images/ironapple.png)Enchanted Iron Apple](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Apple) | II | 6:00 | 
-[![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/src/main/resources/assets/scalingfeast/textures/items/heartyfeast.png)Hearty Feast](https://github.com/yeelp/Scaling-Feast/wiki/Hearty-Feast) | I | 1:00 | The duration is [configurable]().
+[![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/src/main/resources/assets/scalingfeast/textures/items/heartyfeast.png)Hearty Feast](https://github.com/yeelp/Scaling-Feast/wiki/Hearty-Feast) | I | 1:00 | The duration is [configurable](https://github.com/yeelp/Scaling-Feast/wiki/Config#hearty-feast-feast).
 [![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/potion_iron_stomach.png)Energetic Potion](https://github.com/yeelp/Scaling-Feast/wiki/Energetic-Potion) | I | 2:30
 [![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/potion_iron_stomach.png)Energetic Potion](https://github.com/yeelp/Scaling-Feast/wiki/Energetic-Potion) (Extended) | I | 5:00
 [![](https://raw.githubusercontent.com/yeelp/Scaling-Feast/refs/heads/master/images/brewing/potion_iron_stomach.png)Energetic Potion](https://github.com/yeelp/Scaling-Feast/wiki/Energetic-Potion) II | II | 1:25
