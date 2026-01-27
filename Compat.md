@@ -7,4 +7,6 @@ If Scaling Feast detects AppleSkin, Scaling Feast will ensure that AppleSkin dra
 |Version|Notes|
 |:-----:|:----|
 |1.0.0  |Added|
+|1.4.0  |AppleSkin tooltips no longer scale hunger restored in tooltips when the display is set to OVERLAY and instead shows it as the exact amount of hunger restored|
+|1.5.2  |The above change is reverted since it caused multiple other issues|
 
