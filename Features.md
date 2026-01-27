@@ -1,4 +1,4 @@
-Scaling Feast introduces a handful of features and gameplay mechanics changes that can be [configured]() or even disabled entirely. Each feature builds upon the base mechanics of Scaling Feast and aims to use the player's deeper hunger reserves in different ways.
+Scaling Feast introduces a handful of features and gameplay mechanics changes that can be [configured](https://github.com/yeelp/Scaling-Feast/wiki/Config#features-features) or even disabled entirely. Each feature builds upon the base mechanics of Scaling Feast and aims to use the player's deeper hunger reserves in different ways.
 
 ### Available Features
 
