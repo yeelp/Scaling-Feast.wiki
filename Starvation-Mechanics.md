@@ -24,7 +24,7 @@ The the descriptions below, `x` denotes the number of times a player has starved
 In addition to this, players will starve faster (or slower) the more times the starve in a row. The rate is defined in the config.
 
 #### Dynamic Starvation
-When enabled, Scaling Feast will remember how much exhaustion a player receives when at zero hunger. Per hunger point the player "should have" lost while at zero hunger, Scaling Feast will deal a [configurable]() amount of bonus starvation damage to the player. The is added to any [Starvation Scaling](#starvation-scaling).
+When enabled, Scaling Feast will remember how much exhaustion a player receives when at zero hunger. Per hunger point the player "should have" lost while at zero hunger, Scaling Feast will deal a [configurable]() amount of bonus starvation damage to the player. The is added to any [Starvation Scaling](#starvation-scaling). This bonus damage is treated as though it came from separate starvations for the purpose of incrementing Starvation Tracker and applying Starvation Penalties.
 
 ### History
 |Version|Notes|
