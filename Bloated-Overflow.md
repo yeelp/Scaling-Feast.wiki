@@ -1,7 +1,7 @@
 **Bloated Overflow** is a feature in Scaling Feast upon where if a player eats a food item and that food's hunger restored would replenish the player's hunger beyond their maximum, the player receives the [![](https://github.com/yeelp/Scaling-Feast/raw/master/images/bloated.png)Bloated](https://github.com/yeelp/Scaling-Feast/wiki/Bloated) status effect.
 
 ### Mechanics
-A player that 'overeats' (eats a food item that restores more hunger than the player needs), the player can receive the [![](https://github.com/yeelp/Scaling-Feast/raw/master/images/bloated.png)Bloated](https://github.com/yeelp/Scaling-Feast/wiki/Bloated) status effect. The duration of the status effect is [configurable](). The strength of the effect depends on how much excess hunger is restored.
+A player that 'overeats' (eats a food item that restores more hunger than the player needs), the player can receive the [![](https://github.com/yeelp/Scaling-Feast/raw/master/images/bloated.png)Bloated](https://github.com/yeelp/Scaling-Feast/wiki/Bloated) status effect. The duration of the status effect is [configurable](https://github.com/yeelp/Scaling-Feast/wiki/Config#bloated-overflow-bloatedoverflow). The strength of the effect depends on how much excess hunger is restored.
 
 `Bloated Strength = floor((foodstuffs hunger restored - (max hunger - current hunger))/4)`
 
