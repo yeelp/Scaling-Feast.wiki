@@ -1,4 +1,4 @@
-**Health Regen** is a feature in Scaling Feast that allows the player to [configure]() the way natural regeneration works.
+**Health Regen** is a feature in Scaling Feast that allows the player to [configure](https://github.com/yeelp/Scaling-Feast/wiki/Config#health-regen-regen) the way natural regeneration works.
 
 ### Mechanics
 
