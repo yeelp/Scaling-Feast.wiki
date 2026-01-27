@@ -9,7 +9,7 @@
 ### Usage
 Similar to a [Cake](https://minecraft.wiki/w/Cake), a Hearty Feast needs to be placed on top of a solid block before it can be eaten. Also like a Cake, it has seven slices. Eating a slice of Hearty Feast restores the user's hunger by 1 seventh of their maximum hunger (with a configurable [upper bound to hunger restored]() and half of that amount as saturation. Thus, if a player is a zero hunger and fully eats a Hearty Feast, they will be restored to max hunger and half their max hunger in saturation.
 
-In addition, the player receives [Iron Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Stomach) I for 1 minute (This can be configured in [the config]()).
+In addition, the player receives [Iron Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Stomach) I for 1 minute (This can be configured in [the config](https://github.com/yeelp/Scaling-Feast/wiki/Config#hearty-feast-feast)).
 
 #### Piston Interactivity
 Hearty Feasts are broken when pushed by pistons and drop nothing.
