@@ -10,7 +10,7 @@ When a tool with Exhausting strikes an entity, that entity has a 15% chance to r
 
 If a tool with Exhausting strikes a player, then in addition to the 15% chance for a negative effect, that player loses hunger equal to the level of the trait, similar to Famine. This puts Exhausting I slightly weaker than Famine I and Exhausting II slightly weaker than Famine II. The deduction is done through exhaustion, allowing the [Fasting](https://github.com/yeelp/Scaling-Feast/wiki/Fasting) enchantment and [Iron Stomach](https://github.com/yeelp/Scaling-Feast/wiki/Iron-Stomach) to reduce the amount of hunger lost.
 
-When a tool with Famine breaks a block, the player gains exhaustion equal to 3 times the level of the trait (with the default 4 max exhaustion, this equates to roughly 75% of a point of hunger lost per level of the trait). This makes the trait better on weapons and projectiles since these tools aren't used for breaking blocks.
+When a tool with Exhausting breaks a block, the player gains exhaustion equal to 3 times the level of the trait (with the default 4 max exhaustion, this equates to roughly 75% of a point of hunger lost per level of the trait). This makes the trait better on weapons and projectiles since these tools aren't used for breaking blocks.
 
 #### Feasting
 Feasting is a single level trait that functions identically to [Eternal Feast III](https://github.com/yeelp/Scaling-Feast/wiki/Eternal-Feast).
