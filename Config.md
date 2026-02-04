@@ -141,6 +141,11 @@ How the [Starvation Tracker](https://github.com/yeelp/Scaling-Feast/wiki/Starvat
 - `MAX_COLOUR`: uses the [Max Outline Colour Style](#max-outline-colour-style-maxcolourstyle) to represent the Starvation Tracker.
 - `SATURATION`: The Starvation Tracker is represented as a saturation bar that slowly fills up. as the player starves, with a full bar representing the player incurring a Starvation Penalty.
 
+### Icon Style (iconSet)
+The kinds of icons Scaling Feast uses in the [HUD](https://github.com/yeelp/Scaling-Feast/wiki/HUD):
+- `SHANKS`: The default. Scaling Feast draws coloured shanks for hunger and bloated hunger.
+- `CARROTS`: Scaling Feast uses a custom set of carrot icons for hunger and bloated hunger.
+
 ### Max Outline Transparency (maxOutlineTransparency)
 When the player's hunger is not on the same "layer" as their max hunger, and not starving, the max outline becomes partially transparent. The setting controls how transparent it becomes, with 0 representing fully transparent and 1 representing fully opaque.
 
