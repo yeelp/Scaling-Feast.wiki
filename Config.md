@@ -47,6 +47,9 @@ This small category controls additional compatibility settings.
 ### Enable Compatibility Settings (shouldFirePost)
 This option will fire a `RenderGameOverlay.Post` with `ElementType.FOOD` event after Scaling Feast draws its [HUD](https://github.com/yeelp/Scaling-Feast/wiki/Config/hud) info some some mods that draw info above the hunger bar. Typically this should be set to `true`.
 
+### Suppress AppleSkin and LemonSkin Warnings (suppressSkinWarnings)
+This option, if false, will send a message to players that join that using FermiumBooter will fix visual bugs about hunger display in tooltips.
+
 ## Items (items)
 This category tweaks settings for some of Scaling Feast's items.
 
@@ -142,9 +145,14 @@ How the [Starvation Tracker](https://github.com/yeelp/Scaling-Feast/wiki/Starvat
 - `SATURATION`: The Starvation Tracker is represented as a saturation bar that slowly fills up. as the player starves, with a full bar representing the player incurring a Starvation Penalty.
 
 ### Icon Style (iconSet)
-The kinds of icons Scaling Feast uses in the [HUD](https://github.com/yeelp/Scaling-Feast/wiki/HUD):
-- `SHANKS`: The default. Scaling Feast draws coloured shanks for hunger and bloated hunger.
-- `CARROTS`: Scaling Feast uses a custom set of carrot icons for hunger and bloated hunger.
+The kinds of icons Scaling Feast uses in the [HUD](https://github.com/yeelp/Scaling-Feast/wiki/HUD) for regular hunger:
+- `SHANKS`: The default. Scaling Feast draws coloured shanks for hunger.
+- `CARROTS`: Scaling Feast uses a custom set of carrot icons for hunger.
+
+### Bloated Icon Style (bloatedSet)
+The kinds of icons Scaling Feast uses in the [HUD](https://github.com/yeelp/Scaling-Feast/wiki/HUD) for bloated hunger:
+- `SHANKS`: The default. Scaling Feast draws coloured shanks for bloated hunger.
+- `CARROTS`: Scaling Feast uses a custom set of carrot icons for bloated hunger.
 
 ### Max Outline Transparency (maxOutlineTransparency)
 When the player's hunger is not on the same "layer" as their max hunger, and not starving, the max outline becomes partially transparent. The setting controls how transparent it becomes, with 0 representing fully transparent and 1 representing fully opaque.
