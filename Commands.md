@@ -1,11 +1,10 @@
-# The `/scalingfeast` Command
 Scaling Feast adds a new console command: `/scalingfeast`. This console command can be used to set a player's max hunger or saturation level. Scaling Feast doesn't offer a command to change hunger levels, as AppleCore (a **required** dependency for Scaling Feast) [already adds such a command](https://github.com/squeek502/AppleCore/wiki/AppleCore-features).
 
 You can also use this command with its short form alias: `/sf`. All properties present on this wiki page apply to ***both*** `/scalingfeast` *and* `/sf`, as the two commands are the exact same thing. For clarity, this wiki page will only use `/scalingfeast` when documenting features and functionality of the command.
 
 Any console messages written in this wiki use English localization.
 
-## Syntax
+### Syntax
 
 `/scalingfeast <setMax|setSaturation> <player> <amount>`
 
@@ -23,23 +22,29 @@ This wiki page will use `<player>` and `<amount>` to refer to the targeted playe
 
 `/scalingfeast` supports tab auto completion, and target selectors. However, although the command supports target selectors, the command ONLY affects players. (Other entities don't have hunger!)
 
-## Effects
+### Effects
 When provided with the correct arguments, the result of the command depend on the first argument.
 
-### setMax
+#### setMax
 Will set the unmodified max hunger for `<player>` to `<amount>`.
 
 On a success, the sender receives a confirmation message, saying `Success! Set max for player <player> to <amount>.`
 
-### setSaturation
+#### setSaturation
 Will attempt to set the saturation level for `<player>` to `<amount>`. This command can not set a player's saturation level greater than their current hunger value, as per usual Minecraft food stats restrictions. If an amount larger than the specified player's max hunger is specified, the command will set that player's saturation as high as it is allowed.
 
 On a success, the sender receives a confirmation message, saying `Success! set saturation for player <player> to <amount>.`
 
-## Error Messages
+### Error Messages
 While the error messages are hopefully clear enough as is, a more detailed description of each one is given here. The error messages are not always static, so the parts of the message that aren't static will be enclosed in `[]`.
 
 - `Usage: /scalingfeast [command] <player> <amount>`: The sender didn't pass the right amount of arguments to the command. See Syntax.
 - `Player [name] doesn't exist!`: A player by the name `[name]` wasn't found on the server list of online players.
 - `Target selector [selector] found nothing`: Similar to vanilla commands, this message indicates that the specified target selector could not find any players.
 - `Amount must be in range (0, 32767]`: The specified amount was not in the specified range. See Syntax for an explanation of what values this range includes.
+
+### History
+
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Added|
